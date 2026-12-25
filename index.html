@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PlayForge — the AI Game Creation Hub. Build games with AI: 105 tested game-dev prompts (73 visual renders, 60 categories), 64 tools, assets &amp; creators, and 258 real AI indie games shipped worldwide. 100% original prompts, zero trackers.">
+  <meta name="description" content="PlayForge — the AI Game Creation Hub. 953 verified items: 494 AI indie games, 318 game-dev prompts (122 real renders, 60 categories), 25 deep pro guides and 116 tools, assets &amp; creators. 100% original prompts, zero trackers.">
   <meta name="theme-color" content="#081022">
-  <link rel="icon" type="image/svg+xml" href="assets/playforge-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/playforge-logo-512.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PlayForge">
   <meta property="og:title" content="PlayForge — AI Game Creation Hub &amp; Game-Dev Prompt Store">
-  <meta property="og:description" content="Build Games with AI. 105 tested game-dev prompts (73 visual renders), 64 tools/assets/creators, and 258 real AI indie games shipped worldwide.">
+  <meta property="og:description" content="Build Games with AI. 494 AI indie games, 318 game-dev prompts, 25 deep pro guides and 116 tools, assets &amp; creators — 953 verified items, zero trackers.">
   <meta property="og:url" content="https://imloveleejoy-code.github.io/playforge/">
   <meta property="og:image" content="https://imloveleejoy-code.github.io/playforge/assets/playforge-og.png">
   <meta property="og:image:width" content="1200">
@@ -17,7 +18,7 @@
   <meta property="og:image:alt" content="PlayForge — Build Games with AI. Ship Faster.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PlayForge — AI Game Creation Hub &amp; Game-Dev Prompt Store">
-  <meta name="twitter:description" content="Build Games with AI. 105 tested prompts, 64 tools/assets/creators, and 258 real AI indie games shipped worldwide.">
+  <meta name="twitter:description" content="Build Games with AI. 494 AI indie games, 318 game-dev prompts, 25 pro guides, 116 tools/assets/creators — 953 verified items.">
   <meta name="twitter:image" content="https://imloveleejoy-code.github.io/playforge/assets/playforge-og.png">
   <title>PlayForge — AI Game Creation Hub &amp; Game-Dev Prompt Store</title>
   <link rel="stylesheet" href="css/styles.css">
@@ -35,6 +36,7 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="#directory" data-mega-jump="games" data-i18n="nav.games">AI Games</a>
         <a href="#directory" data-mega-jump="prompts" data-i18n="nav.prompts">Prompt Store</a>
+        <a href="#directory" data-mega-jump="guides" data-i18n="nav.guides">Pro Guides</a>
         <a href="#categories" data-i18n="nav.build">Build Your Own</a>
         <a href="#studio" data-i18n="nav.studio">Studio</a>
       </nav>
@@ -52,17 +54,16 @@
   <main>
     <!-- ───────────── HERO ───────────── -->
     <section class="hero" aria-labelledby="heroTitle">
-      <img class="hero-banner-img" src="assets/playforge-hero-banner.webp" alt="" aria-hidden="true" width="1344" height="756" fetchpriority="high">
-      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-mesh" aria-hidden="true"></div>
       <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">AI Game Creation Hub · 100% Original Prompts</span></p>
+          <p class="eyebrow hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">953 verified items · 100% original prompts</span></p>
           <h1 id="heroTitle" class="hero-title">
             <span data-i18n="hero.title1">Build Games with AI.</span>
             <span class="accent" data-i18n="hero.title2">Ship Faster.</span>
           </h1>
-          <p class="hero-sub" data-i18n="hero.sub">Your dedicated hub for AI game development — 105 tested prompts (73 visual renders), 64 tools/assets/creators, and 258 real AI indie games shipped worldwide.</p>
+          <p class="hero-sub" data-i18n="hero.sub">Your dedicated hub for AI game development — 953 verified items: 494 AI indie games, 318 game-dev prompts with 122 real renders, 25 deep pro guides and 116 tools, assets &amp; creators.</p>
 
           <form class="hero-search" id="heroSearchForm" role="search" autocomplete="off">
             <label class="sr-only" for="heroSearch" data-i18n="hero.searchLabel">Search AI games, prompts and tools</label>
@@ -75,11 +76,32 @@
 
           <div class="hero-cta-row">
             <a class="btn btn-primary btn-lg hero-cta-main" href="#directory" id="heroPromptsLink" data-mega-jump="prompts"><span data-i18n="hero.ctaPrompts">Open Prompt Store</span><span aria-hidden="true"> →</span></a>
-            <a class="btn btn-ghost btn-lg" href="#directory" data-mega-jump="games"><span data-i18n="hero.ctaPrimary">Explore 258 AI Games</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ghost btn-lg" href="#directory" data-mega-jump="games"><span data-i18n="hero.ctaPrimary">Explore 494 AI Games</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ghost btn-lg" href="#directory" data-mega-jump="guides"><span data-i18n="hero.ctaGuides">Pro Guides</span><span aria-hidden="true"> →</span></a>
             <a class="btn btn-ghost btn-lg" href="#categories" id="heroBuildLink"><span data-i18n="hero.ctaSecondary">Build your own</span><span aria-hidden="true"> →</span></a>
           </div>
 
-          <p class="hero-trust" data-i18n="hero.trust">258 AI indie games &amp; demos · 322 hand-checked links · 105 game prompts · 0 trackers</p>
+          <p class="hero-trust" data-i18n="hero.trust">953 verified items · 494 AI games · 318 prompts · 25 pro guides · 116 resources · 0 trackers</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-glow"></div>
+          <div class="stack">
+            <div class="stack-card sc-1"></div>
+            <div class="stack-card sc-2"></div>
+            <div class="stack-card sc-3"></div>
+            <div class="stack-card sc-4"></div>
+            <div class="stack-card sc-front">
+              <div class="sc-top"><span class="sc-dot"></span><span class="sc-dot"></span><span class="sc-dot"></span></div>
+              <div class="sc-line w70"></div>
+              <div class="sc-line w45"></div>
+              <div class="sc-tiles"><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="float-chip chip-1"><span class="chip-ico i-blue" id="heroChipPrompts">318</span><span><b data-i18n="hero.chipPrompts">Prompts</b><small data-i18n="hero.chipPromptsSub">60 categories · 122 renders</small></span></div>
+          <div class="float-chip chip-2"><span class="chip-ico i-ice" id="heroChipGuides">25</span><span><b data-i18n="hero.chipGuides">Pro guides</b><small data-i18n="hero.chipGuidesSub">155 steps · 86 sources</small></span></div>
+          <div class="float-chip chip-3"><span class="chip-ico i-navy" id="heroChipGames">494</span><span><b data-i18n="hero.chipGames">AI games</b><small data-i18n="hero.chipGamesSub">6 platforms</small></span></div>
+          <div class="float-chip chip-4"><span class="chip-ico i-blue" id="heroChipResources">116</span><span><b data-i18n="hero.chipResources">Resources</b><small data-i18n="hero.chipResourcesSub">tools · assets · creators</small></span></div>
         </div>
       </div>
     </section>
@@ -90,8 +112,8 @@
         <div class="kpi-strip" id="kpiStrip">
           <div class="kpi-cell">
             <div class="kpi-num" id="kpiEntries">—</div>
-            <div class="kpi-label" data-i18n="kpi.entries">Verified entries</div>
-            <div class="kpi-sub" data-i18n="kpi.entriesSub">Hand-checked, live links</div>
+            <div class="kpi-label" data-i18n="kpi.entries">Verified items</div>
+            <div class="kpi-sub" data-i18n="kpi.entriesSub">Games + prompts + pro guides</div>
           </div>
           <div class="kpi-cell">
             <div class="kpi-num" id="kpiGames">—</div>
@@ -99,14 +121,19 @@
             <div class="kpi-sub" data-i18n="kpi.gamesSub">Across {platforms} platforms</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-num" id="kpiFree">—</div>
-            <div class="kpi-label" data-i18n="kpi.free">Free or open source</div>
-            <div class="kpi-sub" data-i18n="kpi.freeSub">No paywall to start</div>
+            <div class="kpi-num" id="kpiPrompts">—</div>
+            <div class="kpi-label" data-i18n="kpi.prompts">Game prompts</div>
+            <div class="kpi-sub" data-i18n="kpi.promptsSub">60 categories · {images} real renders</div>
           </div>
           <div class="kpi-cell">
-            <div class="kpi-num" id="kpiChecked">100%</div>
-            <div class="kpi-label" data-i18n="kpi.checked">Links checked</div>
-            <div class="kpi-sub" data-i18n="kpi.checkedSub">HTTP-verified Dec 24, 2026</div>
+            <div class="kpi-num" id="kpiGuides">—</div>
+            <div class="kpi-label" data-i18n="kpi.guides">Pro guides</div>
+            <div class="kpi-sub" data-i18n="kpi.guidesSub">{steps} steps · {sources} verified sources</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num" id="kpiResources">—</div>
+            <div class="kpi-label" data-i18n="kpi.resources">Resources</div>
+            <div class="kpi-sub" data-i18n="kpi.resourcesSub">Tools, assets &amp; creators · 100% checked</div>
           </div>
         </div>
       </div>
@@ -123,21 +150,26 @@
           <p class="scope-note" id="dirNote" data-i18n="dir.note">Curated hub for AI-made indie games — verified Dec 24, 2026. Every game here is AI-native or AI-disclosed; the other shelves are for building your own.</p>
         </div>
 
-        <!-- three big section tabs -->
+        <!-- four big section tabs -->
         <div class="mega-tabs" id="megaTabs" role="tablist" aria-label="Directory sections">
           <button type="button" role="tab" class="mega-tab is-active" data-mega="games" id="megaGames" aria-selected="true" aria-controls="dirPanel">
             <span class="mega-kicker" aria-hidden="true">01</span>
-            <span class="mega-main"><span class="mega-label" data-i18n="mega.games">AI Indie Games</span><span class="mega-count" id="megaGamesCount">258</span></span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.games">AI Indie Games</span><span class="mega-count" id="megaGamesCount">494</span></span>
             <span class="mega-sub" data-i18n="mega.gamesSub">Verified games &amp; demos</span>
           </button>
           <button type="button" role="tab" class="mega-tab" data-mega="prompts" id="megaPrompts" aria-selected="false" aria-controls="promptStore">
             <span class="mega-kicker" aria-hidden="true">02</span>
-            <span class="mega-main"><span class="mega-label" data-i18n="mega.prompts">Prompt Store</span><span class="mega-count" id="megaPromptsCount">105</span></span>
-            <span class="mega-sub" data-i18n="mega.promptsSub">60 categories · real previews</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.prompts">Prompt Store</span><span class="mega-count" id="megaPromptsCount">318</span></span>
+            <span class="mega-sub" data-i18n="mega.promptsSub">60 categories · 122 real renders</span>
+          </button>
+          <button type="button" role="tab" class="mega-tab" data-mega="guides" id="megaGuides" aria-selected="false" aria-controls="guidesPanel">
+            <span class="mega-kicker" aria-hidden="true">03</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.guides">Pro Guides</span><span class="mega-count" id="megaGuidesCount">25</span></span>
+            <span class="mega-sub" data-i18n="mega.guidesSub">155 steps · 33 prompt templates · verified sources</span>
           </button>
           <button type="button" role="tab" class="mega-tab" data-mega="build" id="megaBuild" aria-selected="false" aria-controls="dirPanel">
-            <span class="mega-kicker" aria-hidden="true">03</span>
-            <span class="mega-main"><span class="mega-label" data-i18n="mega.build">Build Your Own</span><span class="mega-count" id="megaBuildCount">64</span></span>
+            <span class="mega-kicker" aria-hidden="true">04</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.build">Build Your Own</span><span class="mega-count" id="megaBuildCount">116</span></span>
             <span class="mega-sub" data-i18n="mega.buildSub">Platforms, toolkits, assets, creators</span>
           </button>
         </div>
@@ -199,11 +231,10 @@
         <!-- ───────────── PROMPT STORE PANEL ───────────── -->
         <div class="ps-panel" id="promptStore" hidden aria-labelledby="psTitle">
           <div class="ps-banner">
-            <span class="ps-banner-art" aria-hidden="true"></span>
             <div class="ps-banner-copy">
-              <p class="ps-banner-eyebrow" data-i18n="ps.bannerEyebrow">Game Prompt Store · 105 prompts · 60 categories</p>
+              <p class="ps-banner-eyebrow" data-i18n="ps.bannerEyebrow">Game Prompt Store · 318 prompts · 60 categories</p>
               <h3 id="psTitle" data-i18n="ps.bannerTitle">Ready-to-paste prompts with real result previews</h3>
-              <p class="ps-banner-text" data-i18n="ps.bannerText">105 original prompts written by our studio — 78 templates + 27 fully re-authored upgrades — sorted by the game-dev workflow, from skill VFX to store art.</p>
+              <p class="ps-banner-text" data-i18n="ps.bannerText">318 original prompts written by our studio — 105 from v2 plus 213 brand-new v3 templates across all 10 categories, 122 real result renders, sorted by the game-dev workflow from skill VFX to store art.</p>
               <div class="ps-banner-cta">
                 <a class="btn btn-primary btn-sm" id="psPayhipFree" href="https://payhip.com/b/NzGsu" target="_blank" rel="noopener noreferrer"><span data-i18n="ps.payhipFree">Free Sample 10</span><span aria-hidden="true"> →</span></a>
                 <a class="btn btn-ghost btn-sm ps-banner-ghost" id="psPayhipBrowse" href="https://payhip.com/PlayForgeHQ" target="_blank" rel="noopener noreferrer"><span data-i18n="ps.payhipBrowse">Browse Packs on Payhip</span><span aria-hidden="true"> ↗</span></a>
@@ -298,6 +329,45 @@
             <button type="button" class="btn btn-primary" id="psEmptyClear" data-i18n="empty.clear">Clear filters</button>
           </div>
         </div><!-- /#promptStore -->
+
+        <!-- ───────────── PRO GUIDES PANEL ───────────── -->
+        <div class="pg-panel" id="guidesPanel" hidden aria-labelledby="pgTitle">
+          <div class="pg-banner">
+            <div class="pg-banner-copy">
+              <p class="pg-banner-eyebrow" data-i18n="pg.bannerEyebrow">PlayForge Pro · 25 deep guides · 155 steps</p>
+              <h3 id="pgTitle" data-i18n="pg.bannerTitle">Deep, source-checked guides for shipping AI-made games</h3>
+              <p class="pg-banner-text" data-i18n="pg.bannerText">25 advanced guides across 5 tracks (A–E): end-to-end pipelines, art consistency, code &amp; AI NPCs, sound / store / legal, and real postmortems — with step-by-step accordions, 33 copyable prompt templates and 86 verified source links.</p>
+            </div>
+            <div class="pg-stats" id="pgStats"></div>
+          </div>
+
+          <div class="pg-taxonomy">
+            <div class="pg-cat-chips" id="pgCatChips" role="group" aria-label="Guide categories"></div>
+            <div class="pg-toolbar-row">
+              <div class="pg-level-chips" id="pgLevelChips" role="group" aria-label="Guide level"></div>
+              <div class="search field-search pg-search">
+                <span class="search-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+                </span>
+                <label class="sr-only" for="pgSearch" data-i18n="pg.searchLabel">Search guides</label>
+                <input id="pgSearch" type="search" autocomplete="off" data-i18n-placeholder="pg.searchPlaceholder" placeholder="Search guides, tools, steps…">
+              </div>
+            </div>
+          </div>
+
+          <div class="result-bar">
+            <p id="pgResultCount" aria-live="polite"></p>
+            <button type="button" class="link-btn" id="pgClear" hidden data-i18n="pg.clear">Clear filters</button>
+          </div>
+
+          <div class="pg-list" id="pgList" aria-live="polite"></div>
+          <div class="empty" id="pgEmpty" hidden>
+            <div class="empty-ico" aria-hidden="true">◎</div>
+            <h3 data-i18n="empty.title">No matches yet</h3>
+            <p data-i18n="pg.emptyBody">Try another keyword, category or level.</p>
+            <button type="button" class="btn btn-primary" id="pgEmptyClear" data-i18n="empty.clear">Clear filters</button>
+          </div>
+        </div><!-- /#guidesPanel -->
       </div>
     </section>
 
@@ -376,12 +446,13 @@
           <img class="brand-mark" src="assets/playforge-logo.svg" alt="" width="36" height="36">
           <span class="brand-name">PlayForge</span>
         </a>
-        <p data-i18n="footer.tagline">PlayForge is the AI Game Creation Hub — 105 tested game-dev prompts, 64 tools, assets &amp; creators, and 258 real AI indie games shipped worldwide. Build Games with AI.</p>
+        <p data-i18n="footer.tagline">PlayForge is the AI Game Creation Hub — 318 game-dev prompts, 25 pro guides, 116 tools, assets &amp; creators, and 494 real AI indie games shipped worldwide: 953 verified items. Build Games with AI.</p>
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer.col1">Categories</h4>
         <a href="#directory" data-cat-jump="ai_games" data-i18n="footer.linkGames">AI indie games &amp; demos</a>
-        <a href="#directory" data-mega-jump="prompts" data-i18n="footer.linkPrompts">Prompt Store (105 prompts)</a>
+        <a href="#directory" data-mega-jump="prompts" data-i18n="footer.linkPrompts">Prompt Store (318 prompts)</a>
+        <a href="#directory" data-mega-jump="guides" data-i18n="footer.linkGuides">Pro Guides (25 deep guides)</a>
         <a href="#directory" data-cat-jump="ai_platforms" data-i18n="footer.linkAi">AI game platforms</a>
         <a href="#directory" data-cat-jump="tools" data-i18n="footer.linkTools">Dev toolkits &amp; hubs</a>
         <a href="#directory" data-cat-jump="assets" data-i18n="footer.linkAssets">Asset stores &amp; packs</a>
