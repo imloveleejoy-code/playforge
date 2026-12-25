@@ -75,12 +75,17 @@ const I18N = {
     "head.build.note": "64 hand-checked resources in four shelves — AI game platforms, dev toolkits, asset stores and YouTube creators. Pick a shelf or browse all 64.",
     "head.prompts.eyebrow": "Prompt Store",
     "head.prompts.title": "Game-ready prompts, with real previews",
-    "head.prompts.note": "105 original prompts across 60 categories — 78 templates + 27 fully re-authored upgrades, all commercially usable. 10 free samples copy in one click; paid singles and packs open when checkout goes live.",
+    "head.prompts.note": "105 original prompts across 60 categories — 78 templates + 27 fully re-authored upgrades, all commercially usable. 10 free samples copy in one click; paid prompts stay locked here and ship in the PlayForge Prompt Packs on Payhip.",
     "footer.linkPrompts": "Prompt Store (105 prompts)",
     "ps.bannerEyebrow": "Game Prompt Store · 105 prompts · 60 categories",
     "ps.bannerTitle": "Ready-to-paste prompts with real result previews",
     "ps.bannerText": "105 original prompts written by our studio — 78 templates + 27 fully re-authored upgrades — sorted by the game-dev workflow, from skill VFX to store art.",
-    "ps.notice": "Payments are not open yet — singles {prices} and packs from {packFrom} open when Polar checkout goes live. Free samples copy in one click today.",
+    "ps.notice": "Payhip store live · Stripe payout activation pending — Free Sample 10 ($0), Pack 01 · Starter $9, Pack 02 · Art & UI $19, Pack 03 · Complete $39. Free samples copy in one click today; paid packs open on Payhip once Stripe goes live.",
+    "ps.payhipFree": "Free Sample 10",
+    "ps.payhipBrowse": "Browse Packs on Payhip",
+    "ps.packsTitle": "PlayForge Prompt Packs on Payhip",
+    "ps.packsStatus": "Payhip store live · Stripe payout activation pending",
+    "ps.viewOnPayhip": "View on Payhip",
     "ps.topLabel": "10 categories · 60 subcategories",
     "ps.allCats": "All prompts",
     "ps.resetCat": "Reset category",
@@ -119,9 +124,20 @@ const I18N = {
     "pd.notes": "Notes",
     "pd.copy": "Copy full prompt",
     "pd.copied": "Copied ✓",
-    "pd.lockTitle": "Full prompt opens at launch",
-    "pd.lockText": "Paid prompts stay locked while checkout is closed. Planned single price: {price} · Polar checkout coming soon.",
-    "pd.lockTextRange": "Paid prompts stay locked while checkout is closed. Planned single tier: $2.99–$5.99 · Polar checkout coming soon.",
+    "pd.lockTitle": "Full prompt is in the PlayForge Prompt Packs",
+    "pd.lockText": "Paid prompt bodies stay locked on this page. This prompt ships in the PlayForge Prompt Packs on Payhip (store live · Stripe payout activation pending). Planned single price: {price}.",
+    "pd.lockTextRange": "Paid prompt bodies stay locked on this page. This prompt ships in the PlayForge Prompt Packs on Payhip (store live · Stripe payout activation pending). Planned single tier: $2.99–$5.99.",
+    "pd.packView": "View on Payhip",
+    "pd.packPending": "Payhip store live · Stripe payout activation pending",
+    "pd.packIncluded": "Included in",
+    "pd.packFreeName": "Free Sample 10",
+    "pd.packFreeMeta": "10 prompts + 10 renders · free download",
+    "pd.pack1Name": "Pack 01 · Starter — VFX & Characters",
+    "pd.pack1Meta": "20 prompts + 20 renders · commercial license",
+    "pd.pack2Name": "Pack 02 · Art & UI Bundle",
+    "pd.pack2Meta": "73 prompts + 73 renders · commercial license",
+    "pd.pack3Name": "Pack 03 · Complete Mega-Pack",
+    "pd.pack3Meta": "105 prompts + 73 renders · commercial license",
     "pd.soonSingle": "Single {price} · Coming soon",
     "pd.soonRange": "Single $2.99–$5.99 · Coming soon",
     "pd.packInfo": "{pack} — ${price} · Coming soon",
@@ -197,6 +213,9 @@ const I18N = {
     "studio.p4n": "Review Collector Guard",
     "studio.p4d": "FTC, Google and Yelp review-request compliance MCP. Joyleestudio creator assets & BGM · Coming soon.",
     "studio.p4a": "View on GitHub",
+    "studio.p5n": "PlayForge Prompt Packs",
+    "studio.p5d": "105 game-dev prompts — 4 packs on Payhip, from a free sample to the complete library.",
+    "studio.p5a": "View on Payhip",
     "drawer.close": "Close",
     "drawer.bestFor": "Best for",
     "drawer.aiDisclosure": "AI disclosure",
@@ -282,12 +301,17 @@ const I18N = {
     "head.build.note": "네 선반에 담긴 직접 확인한 자료 64개 — AI 게임 플랫폼, 개발 툴킷, 에셋 스토어, 유튜브 크리에이터. 선반을 고르거나 64개 전체를 둘러보세요.",
     "head.prompts.eyebrow": "프롬프트 스토어",
     "head.prompts.title": "실제 결과 이미지로 미리 보는 게임 제작 프롬프트",
-    "head.prompts.note": "60개 카테고리 오리지널 프롬프트 105종 — 템플릿 78종 + 전면 재작성 업그레이드 27종, 전부 상업 이용 가능. 무료 샘플 10종은 1클릭 복사, 유료 단건·팩은 결제가 열리면 판매를 시작해요.",
+    "head.prompts.note": "60개 카테고리 오리지널 프롬프트 105종 — 템플릿 78종 + 전면 재작성 업그레이드 27종, 전부 상업 이용 가능. 무료 샘플 10종은 1클릭 복사, 유료 프롬프트는 이 페이지에선 잠겨 있고 Payhip의 PlayForge Prompt Packs로 받아요.",
     "footer.linkPrompts": "프롬프트 스토어 (105종)",
     "ps.bannerEyebrow": "게임 프롬프트 스토어 · 105종 · 60 카테고리",
     "ps.bannerTitle": "실제 결과 이미지와 함께, 바로 붙여 쓰는 게임 제작 프롬프트",
     "ps.bannerText": "우리 스튜디오가 직접 쓴 오리지널 프롬프트 105종 — 템플릿 78종 + 전면 재작성 업그레이드 27종 — 스킬 이펙트부터 스토어 아트까지 게임 제작 순서대로 정리했어요.",
-    "ps.notice": "아직 결제는 열리지 않았어요 — 단건 {prices}, 팩은 {packFrom}부터, Polar 결제가 연결되면 판매를 시작해요. 무료 샘플 10종은 지금 바로 1클릭 복사돼요.",
+    "ps.notice": "Payhip 스토어 라이브 · Stripe 정산 활성화 대기 중 — 무료 샘플 10종($0), Pack 01 · Starter $9, Pack 02 · Art & UI $19, Pack 03 · Complete $39. 무료 샘플 10종은 지금 1클릭 복사돼요. 유료 팩은 Stripe가 활성화되면 Payhip에서 바로 결제돼요.",
+    "ps.payhipFree": "무료 샘플 10종",
+    "ps.payhipBrowse": "Payhip에서 팩 보기",
+    "ps.packsTitle": "Payhip의 PlayForge Prompt Packs",
+    "ps.packsStatus": "Payhip 스토어 라이브 · Stripe 정산 활성화 대기 중",
+    "ps.viewOnPayhip": "Payhip에서 보기",
     "ps.topLabel": "대분류 10개 · 소분류 60개",
     "ps.allCats": "전체 프롬프트",
     "ps.resetCat": "카테고리 초기화",
@@ -326,9 +350,20 @@ const I18N = {
     "pd.notes": "메모",
     "pd.copy": "전체 프롬프트 복사",
     "pd.copied": "복사됨 ✓",
-    "pd.lockTitle": "전체 프롬프트는 판매 시작 때 열려요",
-    "pd.lockText": "결제가 열리기 전까지 유료 프롬프트는 잠겨 있어요. 예정 단건가 {price} · Polar 결제 준비 중.",
-    "pd.lockTextRange": "결제가 열리기 전까지 유료 프롬프트는 잠겨 있어요. 예정 단건 가격대 $2.99~$5.99 · Polar 결제 준비 중.",
+    "pd.lockTitle": "전체 프롬프트는 PlayForge Prompt Packs에 있어요",
+    "pd.lockText": "유료 프롬프트 원문은 이 페이지에서 잠겨 있어요. 이 프롬프트는 Payhip의 PlayForge Prompt Packs에 포함돼 있어요(스토어 라이브 · Stripe 정산 활성화 대기 중). 예정 단건가 {price}.",
+    "pd.lockTextRange": "유료 프롬프트 원문은 이 페이지에서 잠겨 있어요. 이 프롬프트는 Payhip의 PlayForge Prompt Packs에 포함돼 있어요(스토어 라이브 · Stripe 정산 활성화 대기 중). 예정 단건 가격대 $2.99~$5.99.",
+    "pd.packView": "Payhip에서 보기",
+    "pd.packPending": "Payhip 스토어 라이브 · Stripe 정산 활성화 대기 중",
+    "pd.packIncluded": "포함된 팩",
+    "pd.packFreeName": "무료 샘플 10종",
+    "pd.packFreeMeta": "프롬프트 10종 + 렌더 10장 · 무료 다운로드",
+    "pd.pack1Name": "Pack 01 · Starter — VFX & 캐릭터",
+    "pd.pack1Meta": "프롬프트 20종 + 렌더 20장 · 상업 라이선스",
+    "pd.pack2Name": "Pack 02 · Art & UI 번들",
+    "pd.pack2Meta": "프롬프트 73종 + 렌더 73장 · 상업 라이선스",
+    "pd.pack3Name": "Pack 03 · Complete 메가팩",
+    "pd.pack3Meta": "프롬프트 105종 + 렌더 73장 · 상업 라이선스",
     "pd.soonSingle": "단건 {price} · 준비 중",
     "pd.soonRange": "단건 $2.99~$5.99 · 준비 중",
     "pd.packInfo": "{pack} — ${price} · 준비 중",
@@ -404,6 +439,9 @@ const I18N = {
     "studio.p4n": "Review Collector Guard",
     "studio.p4d": "FTC·구글·옐프 리뷰 요청 규정을 검사하는 MCP. Joyleestudio 크리에이터 에셋·BGM · 준비 중.",
     "studio.p4a": "GitHub에서 보기",
+    "studio.p5n": "PlayForge Prompt Packs",
+    "studio.p5d": "게임 제작 프롬프트 105종 — 무료 샘플부터 전체 라이브러리까지 Payhip 4개 팩.",
+    "studio.p5a": "Payhip에서 보기",
     "drawer.close": "닫기",
     "drawer.bestFor": "이럴 때 좋아요",
     "drawer.aiDisclosure": "AI 활용 고지",
@@ -442,7 +480,27 @@ const STUDIO = [
   { key: "p2", url: "https://imloveleejoy-code.github.io/flopdesk/", status: "soon" },
   { key: "p3", url: "https://imloveleejoy-code.github.io/receipt-ledger/", status: "live" },
   { key: "p4", url: "https://github.com/imloveleejoy-code/review-collector-guard-mcp", status: "live" },
+  { key: "p5", url: "https://payhip.com/PlayForgeHQ", status: "live" },
 ];
+
+/* Payhip store — real product URLs (store live · Stripe payout activation pending) */
+const PAYHIP = {
+  store: "https://payhip.com/PlayForgeHQ",
+  freeDef: { url: "https://payhip.com/b/NzGsu", nameKey: "pd.packFreeName", metaKey: "pd.packFreeMeta", price: "$0" },
+  p1: { url: "https://payhip.com/b/PTIcu", nameKey: "pd.pack1Name", metaKey: "pd.pack1Meta", price: "$9" },
+  p2: { url: "https://payhip.com/b/zLbO6", nameKey: "pd.pack2Name", metaKey: "pd.pack2Meta", price: "$19" },
+  p3: { url: "https://payhip.com/b/pOawm", nameKey: "pd.pack3Name", metaKey: "pd.pack3Meta", price: "$39" },
+  // prompts that ship inside Pack 01 · Starter (12 VFX + 8 characters)
+  p1Ids: new Set(["VFX-001", "VFX-002", "VFX-003", "VFX-004", "VFX-005", "VFX-006", "VFX-007", "VFX-008", "VFX-009", "VFX-010", "VFX-011", "VFX-012", "CHAR-001", "CHAR-002", "CHAR-003", "CHAR-004", "CHAR-005", "CHAR-014", "CHAR-015", "CHAR-017"]),
+};
+const PAYHIP_P2_PACKS = new Set(["pack_item_icons", "pack_world_tiles", "pack_ui_kit", "pack_store_art"]);
+function payhipPackFor(it) {
+  if (it.free_sample) return PAYHIP.freeDef;
+  if (it.pack_id === "pack_vfx_starter") return PAYHIP.p1;
+  if (it.pack_id === "pack_char_sheets") return PAYHIP.p1Ids.has(it.id) ? PAYHIP.p1 : PAYHIP.p2;
+  if (PAYHIP_P2_PACKS.has(it.pack_id)) return PAYHIP.p2;
+  return PAYHIP.p3;
+}
 
 /* ───────────── State ───────────── */
 const DEFAULT_CAT = "ai_games"; // AI indie games are the main shelf
@@ -1381,11 +1439,13 @@ function renderPromptDrawer() {
 
   const pack = $("#pDrawerPackBlock");
   if (it.pack_id) {
-    const packName = L === "ko" ? it.pack_title_ko || it.pack_title_en || it.pack_id : it.pack_title_en || it.pack_id;
+    const pk = payhipPackFor(it);
     pack.hidden = false;
-    $("#pDrawerPack").textContent = it.pack_price_usd != null
-      ? t("pd.packInfo", { pack: packName, price: (Math.round(it.pack_price_usd * 100) / 100).toFixed(2) })
-      : packName;
+    $("#pDrawerPack").innerHTML =
+      `<span class="pd-pack-name">${esc(t(pk.nameKey))} — ${esc(pk.price)}</span>` +
+      `<span class="pd-pack-meta">${esc(t(pk.metaKey))}</span>` +
+      `<a class="pd-pack-link" href="${esc(pk.url)}" target="_blank" rel="noopener noreferrer">${esc(t("pd.packView"))} <span aria-hidden="true">↗</span></a>` +
+      `<span class="pd-pack-note">${esc(t("pd.packPending"))}</span>`;
   } else {
     pack.hidden = true;
   }
