@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PlayForge — the AI Indie Game Hub & Game-Dev Prompt Store: 258 AI-native and AI-disclosed indie games across Steam, itch.io, Mobile, Roblox, Browser and YouTube, a 105-prompt game-dev Prompt Store across 60 categories, and 64 platforms, toolkits, assets and creators to build your own.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlayForge">
+  <meta property="og:title" content="PlayForge — AI Indie Game Hub &amp; Game-Dev Prompt Store">
+  <meta property="og:description" content="258 hand-checked AI indie games across 6 platforms, a 105-prompt game-dev Prompt Store across 60 categories, and 64 platforms, toolkits, assets and creators to build your own.">
+  <meta property="og:url" content="https://imloveleejoy-code.github.io/playforge/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PlayForge — AI Indie Game Hub &amp; Game-Dev Prompt Store">
+  <meta name="twitter:description" content="258 hand-checked AI indie games across 6 platforms, a 105-prompt game-dev Prompt Store across 60 categories, and 64 platforms, toolkits, assets and creators to build your own.">
+  <title>PlayForge — AI Indie Game Hub &amp; Game-Dev Prompt Store</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#directory" data-i18n="a11y.skip">Skip to directory</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="PlayForge home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M17 14v6M14 17h6"/></svg>
+        </span>
+        <span class="brand-name" id="brandName">PlayForge</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#directory" data-mega-jump="games" data-i18n="nav.games">AI Games</a>
+        <a href="#directory" data-mega-jump="prompts" data-i18n="nav.prompts">Prompt Store</a>
+        <a href="#categories" data-i18n="nav.build">Build Your Own</a>
+        <a href="#studio" data-i18n="nav.studio">Studio</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" data-i18n-aria="a11y.lang" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">KO</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-cta" href="#directory" data-i18n="nav.cta">Browse AI games</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────── HERO ───────────── -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">PlayForge · Curated worldwide · Link-checked Dec 24, 2026</span></p>
+          <h1 id="heroTitle" class="hero-title">
+            <span data-i18n="hero.title1">AI-made indie games,</span>
+            <span class="accent" data-i18n="hero.title2">hand-checked &amp; mapped.</span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero.sub">The curated hub for real indie games built with — or openly disclosing — AI: LLM-driven dialogue, AI-generated art, vibe-coded builds and world-model demos. Every link opened and verified, plus the platforms, toolkits, assets and creators to make your own.</p>
+
+          <form class="hero-search" id="heroSearchForm" role="search" autocomplete="off">
+            <label class="sr-only" for="heroSearch" data-i18n="hero.searchLabel">Search AI indie games</label>
+            <span class="search-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+            </span>
+            <input id="heroSearch" type="search" data-i18n-placeholder="hero.searchPlaceholder" placeholder="Search AI indie games, tools, creators…">
+            <button class="btn btn-primary" type="submit" data-i18n="hero.searchBtn">Search</button>
+          </form>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary btn-lg" href="#directory" data-mega-jump="games"><span data-i18n="hero.ctaPrimary">Browse AI indie games</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ghost btn-lg" href="#directory" id="heroPromptsLink" data-mega-jump="prompts"><span data-i18n="hero.ctaPrompts">Explore the Prompt Store</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ghost btn-lg" href="#categories" id="heroBuildLink"><span data-i18n="hero.ctaSecondary">Build your own</span><span aria-hidden="true"> →</span></a>
+          </div>
+
+          <p class="hero-trust" data-i18n="hero.trust">258 AI indie games &amp; demos · 322 hand-checked links · 105 game prompts · 0 trackers</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-glow"></div>
+          <div class="stack">
+            <div class="stack-card sc-1"></div>
+            <div class="stack-card sc-2"></div>
+            <div class="stack-card sc-3"></div>
+            <div class="stack-card sc-4"></div>
+            <div class="stack-card sc-front">
+              <div class="sc-top"><span class="sc-dot"></span><span class="sc-dot"></span><span class="sc-dot"></span></div>
+              <div class="sc-line w70"></div>
+              <div class="sc-line w45"></div>
+              <div class="sc-tiles"><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="float-chip chip-1"><span class="chip-ico i-blue">AI</span><div><b>Wuxia Survivors</b><small data-i18n="hero.chip1">AI-built roguelite · 2026</small></div></div>
+          <div class="float-chip chip-2"><span class="chip-ico i-navy">LLM</span><div><b>NULL</b><small data-i18n="hero.chip2">AI dialogue game · 2026</small></div></div>
+          <div class="float-chip chip-3"><span class="chip-ico i-ice">AI</span><div><b>Genie 4</b><small data-i18n="hero.chip3">World model · 2026</small></div></div>
+          <div class="float-chip chip-4"><span class="chip-ico i-blue">▶</span><div><b>Taipei Rush</b><small data-i18n="hero.chip4">AI-coded browser game</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── KPI STRIP ───────────── -->
+    <section class="kpi-section" aria-label="PlayForge at a glance">
+      <div class="container">
+        <div class="kpi-strip" id="kpiStrip">
+          <div class="kpi-cell">
+            <div class="kpi-num" id="kpiEntries">—</div>
+            <div class="kpi-label" data-i18n="kpi.entries">Verified entries</div>
+            <div class="kpi-sub" data-i18n="kpi.entriesSub">Hand-checked, live links</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num" id="kpiGames">—</div>
+            <div class="kpi-label" data-i18n="kpi.games">AI indie games</div>
+            <div class="kpi-sub" data-i18n="kpi.gamesSub">Across {platforms} platforms</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num" id="kpiFree">—</div>
+            <div class="kpi-label" data-i18n="kpi.free">Free or open source</div>
+            <div class="kpi-sub" data-i18n="kpi.freeSub">No paywall to start</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num" id="kpiChecked">100%</div>
+            <div class="kpi-label" data-i18n="kpi.checked">Links checked</div>
+            <div class="kpi-sub" data-i18n="kpi.checkedSub">HTTP-verified Dec 24, 2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── DIRECTORY (AI Indie Games · Prompt Store · Build Your Own) ───────────── -->
+    <section class="section directory-section" id="directory" aria-labelledby="dirTitle">
+      <div class="container">
+        <div class="section-head dir-head">
+          <div>
+            <p class="eyebrow" id="dirEyebrow" data-i18n="dir.eyebrow">The directory</p>
+            <h2 id="dirTitle" data-i18n="dir.title">AI indie games first</h2>
+          </div>
+          <p class="scope-note" id="dirNote" data-i18n="dir.note">Curated hub for AI-made indie games — verified Dec 24, 2026. Every game here is AI-native or AI-disclosed; the other shelves are for building your own.</p>
+        </div>
+
+        <!-- three big section tabs -->
+        <div class="mega-tabs" id="megaTabs" role="tablist" aria-label="Directory sections">
+          <button type="button" role="tab" class="mega-tab is-active" data-mega="games" id="megaGames" aria-selected="true" aria-controls="dirPanel">
+            <span class="mega-kicker" aria-hidden="true">01</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.games">AI Indie Games</span><span class="mega-count" id="megaGamesCount">258</span></span>
+            <span class="mega-sub" data-i18n="mega.gamesSub">Verified games &amp; demos</span>
+          </button>
+          <button type="button" role="tab" class="mega-tab" data-mega="prompts" id="megaPrompts" aria-selected="false" aria-controls="promptStore">
+            <span class="mega-kicker" aria-hidden="true">02</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.prompts">Prompt Store</span><span class="mega-count" id="megaPromptsCount">105</span></span>
+            <span class="mega-sub" data-i18n="mega.promptsSub">60 categories · real previews</span>
+          </button>
+          <button type="button" role="tab" class="mega-tab" data-mega="build" id="megaBuild" aria-selected="false" aria-controls="dirPanel">
+            <span class="mega-kicker" aria-hidden="true">03</span>
+            <span class="mega-main"><span class="mega-label" data-i18n="mega.build">Build Your Own</span><span class="mega-count" id="megaBuildCount">64</span></span>
+            <span class="mega-sub" data-i18n="mega.buildSub">Platforms, toolkits, assets, creators</span>
+          </button>
+        </div>
+
+        <div id="dirPanel">
+        <div class="dir-tabs" id="dirTabs" role="tablist" aria-label="Categories"></div>
+
+        <div class="toolbar">
+          <div class="toolbar-row toolbar-row-1">
+            <div class="search field-search">
+              <span class="search-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+              </span>
+              <label class="sr-only" for="dirSearch" data-i18n="dir.searchLabel">Search entries</label>
+              <input id="dirSearch" type="search" autocomplete="off" data-i18n-placeholder="dir.searchPlaceholder" placeholder="Search by name, tag or use case…">
+            </div>
+            <div class="field-sort">
+              <label for="sortSelect" data-i18n="dir.sortLabel">Sort</label>
+              <select id="sortSelect">
+                <option value="featured" data-i18n="dir.sortFeatured">Featured first</option>
+                <option value="az" data-i18n="dir.sortAz">A → Z</option>
+                <option value="newest" data-i18n="dir.sortNewest">Newest first</option>
+              </select>
+            </div>
+            <div class="view-toggle" role="group" data-i18n-aria="a11y.view" aria-label="View">
+              <button type="button" class="view-btn is-active" data-view="grid" aria-pressed="true" data-i18n="dir.viewGrid">Grid</button>
+              <button type="button" class="view-btn" data-view="compact" aria-pressed="false" data-i18n="dir.viewCompact">Compact</button>
+            </div>
+            <button type="button" class="saved-toggle" id="savedToggle" aria-pressed="false">
+              <span class="star-ico" aria-hidden="true">★</span><span data-i18n="dir.savedOnly">Saved only</span><span class="count-pill" id="favCount">0</span>
+            </button>
+          </div>
+
+          <div class="toolbar-row toolbar-row-2">
+            <div class="chip-group chip-group-platforms" id="platformChips" role="group" data-i18n-aria="a11y.platform" aria-label="Platform" hidden></div>
+            <div class="chip-group" id="pricingChips" role="group" data-i18n-aria="a11y.pricing" aria-label="Pricing"></div>
+            <div class="chip-group chip-group-tags" id="tagChips" role="group" data-i18n-aria="a11y.tags" aria-label="Tags"></div>
+          </div>
+        </div>
+
+        <div class="result-bar">
+          <p id="resultCount" aria-live="polite"></p>
+          <button type="button" class="link-btn" id="clearFilters" hidden data-i18n="dir.clear">Clear filters</button>
+        </div>
+
+        <div class="cards" id="cards" aria-live="polite"></div>
+        <div class="load-more" id="loadMoreWrap" hidden>
+          <button type="button" class="btn btn-ghost btn-lg" id="loadMoreBtn"></button>
+          <span class="load-more-hint" id="loadMoreHint"></span>
+        </div>
+        <div class="empty" id="emptyState" hidden>
+          <div class="empty-ico" aria-hidden="true">◎</div>
+          <h3 data-i18n="empty.title">No matches yet</h3>
+          <p data-i18n="empty.body">Try another keyword, or clear the filters to see the full hub.</p>
+          <button type="button" class="btn btn-primary" id="emptyClear" data-i18n="empty.clear">Clear filters</button>
+        </div>
+        </div><!-- /#dirPanel -->
+
+        <!-- ───────────── PROMPT STORE PANEL ───────────── -->
+        <div class="ps-panel" id="promptStore" hidden aria-labelledby="psTitle">
+          <div class="ps-banner">
+            <div class="ps-banner-copy">
+              <p class="ps-banner-eyebrow" data-i18n="ps.bannerEyebrow">Game Prompt Store · 105 prompts · 60 categories</p>
+              <h3 id="psTitle" data-i18n="ps.bannerTitle">Ready-to-paste prompts with real result previews</h3>
+              <p class="ps-banner-text" data-i18n="ps.bannerText">105 original prompts written by our studio — 78 templates + 27 fully re-authored upgrades — sorted by the game-dev workflow, from skill VFX to store art.</p>
+            </div>
+            <div class="ps-stats" id="psStats"></div>
+          </div>
+
+          <div class="ps-notice" role="note">
+            <span class="ps-notice-dot" aria-hidden="true"></span>
+            <span id="psNoticeText">Payments are not open yet — singles $2.99–$4.99 and packs from $12.99 open when Polar checkout goes live. Free samples copy in one click today.</span>
+          </div>
+
+          <div class="ps-taxonomy">
+            <div class="ps-tax-head">
+              <span class="chip-label" data-i18n="ps.topLabel">10 categories · 60 subcategories</span>
+              <button type="button" class="link-btn" id="psTaxReset" hidden data-i18n="ps.resetCat">Reset category</button>
+            </div>
+            <div class="ps-top-chips" id="psTopChips" role="group" aria-label="Prompt categories"></div>
+            <div class="ps-sub-row" id="psSubRow" hidden>
+              <p class="ps-sub-title" id="psSubTitle"></p>
+              <div class="ps-sub-chips" id="psSubChips" role="group" aria-label="Prompt subcategories"></div>
+            </div>
+          </div>
+
+          <div class="ps-toolbar">
+            <div class="ps-toolbar-row">
+              <div class="search field-search">
+                <span class="search-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+                </span>
+                <label class="sr-only" for="psSearch" data-i18n="ps.searchLabel">Search prompts</label>
+                <input id="psSearch" type="search" autocomplete="off" data-i18n-placeholder="ps.searchPlaceholder" placeholder="Search prompts, models, tags…">
+              </div>
+              <div class="field-sort">
+                <label for="psModel" data-i18n="ps.modelLabel">Model</label>
+                <select id="psModel"></select>
+              </div>
+            </div>
+            <div class="ps-toolbar-row ps-filter-row">
+              <div class="chip-group" id="psFilterChips" role="group" aria-label="Prompt filters"></div>
+            </div>
+          </div>
+
+          <div class="result-bar">
+            <p id="psResultCount" aria-live="polite"></p>
+            <button type="button" class="link-btn" id="psClear" hidden data-i18n="ps.clear">Clear filters</button>
+          </div>
+
+          <div class="ps-grid" id="psGrid" aria-live="polite"></div>
+          <div class="load-more" id="psLoadMoreWrap" hidden>
+            <button type="button" class="btn btn-ghost btn-lg" id="psLoadMoreBtn"></button>
+            <span class="load-more-hint" id="psLoadMoreHint"></span>
+          </div>
+          <div class="empty" id="psEmpty" hidden>
+            <div class="empty-ico" aria-hidden="true">◎</div>
+            <h3 data-i18n="empty.title">No matches yet</h3>
+            <p data-i18n="ps.emptyBody">Try another keyword, model or category.</p>
+            <button type="button" class="btn btn-primary" id="psEmptyClear" data-i18n="empty.clear">Clear filters</button>
+          </div>
+        </div><!-- /#promptStore -->
+      </div>
+    </section>
+
+    <!-- ───────────── SLIM RIBBON (right under the AI games grid) ───────────── -->
+    <section class="ribbon-wrap" aria-label="From our studio">
+      <div class="container">
+        <a class="ribbon" href="#studio">
+          <span class="ribbon-tag" data-i18n="ribbon.tag">From our studio</span>
+          <span class="ribbon-text"><b data-i18n="ribbon.lead">Inspired to make your own AI game?</b> <span data-i18n="ribbon.text">Explore our studio's tools, audio &amp; starter packs</span></span>
+          <span class="ribbon-link"><span data-i18n="ribbon.link">Explore</span> <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ───────────── BUILD YOUR OWN ───────────── -->
+    <section class="section categories-section" id="categories" aria-labelledby="catTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="cat.eyebrow">Build your own</p>
+          <h2 id="catTitle" data-i18n="cat.title">Everything you need to make your own AI game</h2>
+          <p class="section-sub" data-i18n="cat.sub">Four shelves that take you from prompt to playable — AI platforms, dev toolkits, asset packs and the creators to follow.</p>
+        </div>
+        <div class="cat-grid" id="catGrid"></div>
+      </div>
+    </section>
+
+    <!-- ───────────── NAVY RHYTHM BAND ───────────── -->
+    <section class="navy-band" id="about" aria-labelledby="navyTitle">
+      <div class="container">
+        <div class="navy-head">
+          <p class="eyebrow eyebrow-light" data-i18n="navy.eyebrow">Curation principles</p>
+          <h2 id="navyTitle" data-i18n="navy.title">How this hub is kept honest</h2>
+        </div>
+        <div class="navy-grid">
+          <article class="navy-card">
+            <div class="navy-num">01</div>
+            <h3 data-i18n="navy.p1t">Every link checked by hand</h3>
+            <p data-i18n="navy.p1b">Each entry was opened on Dec 24, 2026 and its HTTP status recorded. No guessed or made-up URLs.</p>
+          </article>
+          <article class="navy-card">
+            <div class="navy-num">02</div>
+            <h3 data-i18n="navy.p2t">No pay-to-rank, no trackers</h3>
+            <p data-i18n="navy.p2b">Zero external scripts, fonts or analytics. Order is editorial only, and every outbound link opens in a new tab.</p>
+          </article>
+          <article class="navy-card">
+            <div class="navy-num">03</div>
+            <h3 data-i18n="navy.p3t">Honest about the scope</h3>
+            <p data-i18n="navy.p3b">A curated hub for AI-made indie games — not a claim to list every game ever made. Each entry states how AI was used, and the catalog keeps growing from one JSON file.</p>
+          </article>
+          <article class="navy-card">
+            <div class="navy-num">04</div>
+            <h3 data-i18n="navy.p4t">Know a game we missed?</h3>
+            <p data-i18n="navy.p4b">The catalog is a single open file. Ask Pickle to add an AI-made indie game and it lands in the next update with the same checks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── BUILT BY OUR STUDIO ───────────── -->
+    <section class="section studio-section" id="studio" aria-labelledby="studioTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="studio.eyebrow">Built by our studio</p>
+          <h2 id="studioTitle" data-i18n="studio.title">More from the same makers</h2>
+          <p class="section-sub" data-i18n="studio.sub">Independent tools and starter packs we design and run ourselves — for people making their own games.</p>
+        </div>
+        <div class="studio-grid" id="studioGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M17 14v6M14 17h6"/></svg>
+          </span>
+          <span class="brand-name">PlayForge</span>
+        </a>
+        <p data-i18n="footer.tagline">A White &amp; Blue curated hub for AI-made indie games — plus the platforms, toolkits, assets and creators to build your own.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col1">Categories</h4>
+        <a href="#directory" data-cat-jump="ai_games" data-i18n="footer.linkGames">AI indie games &amp; demos</a>
+        <a href="#directory" data-mega-jump="prompts" data-i18n="footer.linkPrompts">Prompt Store (105 prompts)</a>
+        <a href="#directory" data-cat-jump="ai_platforms" data-i18n="footer.linkAi">AI game platforms</a>
+        <a href="#directory" data-cat-jump="tools" data-i18n="footer.linkTools">Dev toolkits &amp; hubs</a>
+        <a href="#directory" data-cat-jump="assets" data-i18n="footer.linkAssets">Asset stores &amp; packs</a>
+        <a href="#directory" data-cat-jump="creators" data-i18n="footer.linkCreators">YouTube creators</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col2">About</h4>
+        <a href="#about" data-i18n="footer.linkCuration">Curation principles</a>
+        <a href="#studio" data-i18n="footer.linkStudio">Built by our studio</a>
+        <p class="footer-note" data-i18n="footer.note">Curated hub for AI-made indie games — verified Dec 24, 2026.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footer.copy">© 2026 PlayForge · No trackers, no external scripts.</span>
+      <span data-i18n="footer.built">Static site · one JSON catalog</span>
+    </div>
+  </footer>
+
+  <!-- ───────────── PROMPT DETAIL DRAWER ───────────── -->
+  <div class="drawer-overlay" id="pDrawerOverlay" hidden></div>
+  <aside class="drawer pdrawer" id="pDrawer" role="dialog" aria-modal="true" aria-labelledby="pDrawerTitle" hidden>
+    <div class="drawer-head">
+      <div class="drawer-head-tags">
+        <span class="chip chip-cat" id="pDrawerTop"></span>
+        <span class="chip chip-plat" id="pDrawerSub"></span>
+      </div>
+      <button type="button" class="icon-btn" id="pDrawerClose" data-i18n-aria="drawer.close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body pdrawer-body">
+      <div class="pd-hero" id="pDrawerHero"></div>
+      <div class="pd-badges" id="pDrawerBadges"></div>
+      <p class="pd-also" id="pDrawerAlso" hidden></p>
+      <h2 id="pDrawerTitle"></h2>
+      <p class="pd-alt" id="pDrawerAlt" hidden></p>
+      <p class="pd-desc" id="pDrawerDesc"></p>
+
+      <div class="pd-block">
+        <div class="pd-block-head">
+          <h4 data-i18n="pd.prompt">Prompt</h4>
+          <span class="pd-words" id="pDrawerWords"></span>
+        </div>
+        <div class="pd-prompt" id="pDrawerPromptBox">
+          <pre id="pDrawerPrompt"></pre>
+          <div class="pd-lock" id="pDrawerLock" hidden>
+            <b data-i18n="pd.lockTitle">Full prompt opens at launch</b>
+            <span id="pDrawerLockText"></span>
+          </div>
+        </div>
+        <div class="pd-actions">
+          <button type="button" class="btn btn-primary" id="pDrawerCopy"><span id="pDrawerCopyText">Copy full prompt</span></button>
+          <span class="pd-soon" id="pDrawerSoon" hidden></span>
+        </div>
+      </div>
+
+      <div class="pd-block">
+        <h4 data-i18n="pd.negative">Negative rules</h4>
+        <div class="tag-row" id="pDrawerNeg"></div>
+      </div>
+      <div class="pd-block" id="pDrawerEnginesBlock">
+        <h4 data-i18n="pd.engines">Engine compatibility</h4>
+        <div class="tag-row" id="pDrawerEngines"></div>
+      </div>
+      <div class="pd-block" id="pDrawerVarsBlock" hidden>
+        <h4 data-i18n="pd.variables">Variables to fill</h4>
+        <div class="tag-row" id="pDrawerVars"></div>
+      </div>
+      <div class="pd-block">
+        <h4 data-i18n="pd.license">License</h4>
+        <p id="pDrawerLicense"></p>
+      </div>
+      <div class="pd-block" id="pDrawerPackBlock" hidden>
+        <h4 data-i18n="pd.pack">Included in pack</h4>
+        <p id="pDrawerPack"></p>
+      </div>
+      <div class="pd-block">
+        <h4 data-i18n="pd.source">Source</h4>
+        <p id="pDrawerSource"></p>
+        <p class="pd-inspired" id="pDrawerInspired" hidden></p>
+      </div>
+      <div class="pd-block" id="pDrawerNotesBlock" hidden>
+        <h4 data-i18n="pd.notes">Notes</h4>
+        <p id="pDrawerNotes"></p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ───────────── DETAIL DRAWER ───────────── -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-head">
+      <div class="drawer-head-tags">
+        <span class="chip chip-cat" id="drawerCategory"></span>
+        <span class="chip chip-plat" id="drawerPlatform" hidden></span>
+      </div>
+      <button type="button" class="icon-btn" id="drawerClose" data-i18n-aria="drawer.close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <h2 id="drawerTitle"></h2>
+      <p class="drawer-summary" id="drawerSummary"></p>
+
+      <div class="drawer-block">
+        <h4 data-i18n="drawer.bestFor">Best for</h4>
+        <p id="drawerBest"></p>
+      </div>
+      <div class="drawer-block" id="drawerDisclosureBlock" hidden>
+        <h4 data-i18n="drawer.aiDisclosure">AI disclosure</h4>
+        <p class="drawer-disclosure" id="drawerDisclosure"></p>
+      </div>
+      <div class="drawer-meta">
+        <div class="drawer-block">
+          <h4 data-i18n="drawer.pricing">Pricing</h4>
+          <p id="drawerPricing"></p>
+        </div>
+        <div class="drawer-block">
+          <h4 data-i18n="drawer.verified">Verified</h4>
+          <p id="drawerVerified"></p>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h4 data-i18n="drawer.tags">Tags</h4>
+        <div class="tag-row" id="drawerTags"></div>
+      </div>
+      <div class="drawer-url" id="drawerUrl"></div>
+    </div>
+    <div class="drawer-foot">
+      <a class="btn btn-primary btn-lg" id="drawerLink" href="#" target="_blank" rel="noopener noreferrer"><span data-i18n="drawer.open">Open official site</span><span aria-hidden="true"> ↗</span></a>
+      <button type="button" class="btn btn-ghost btn-lg" id="drawerFav" aria-pressed="false"><span class="star-ico" aria-hidden="true">★</span><span id="drawerFavText"></span></button>
+    </div>
+  </aside>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
