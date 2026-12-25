@@ -15,18 +15,18 @@ and **116 Build Your Own resources** — AI game platforms 14, dev toolkits 68 (
 - `data/prompts.json` — 318 prompts (105 v2 + 213 v3 originals; balanced 30–35 per category; 122 images; 10 free samples; 308 paid prompts locked — `prompt_en: null`, only a ≤240-char preview ships)
 - `data/guides.json` — 25 Pro Guides from `playforge_pro_library/guides_pro.json` (A–E categories, 155 steps, 33 prompt templates, 86 pitfalls, 86 facts, 86 unique sources)
 - `assets/prompt-samples/*.webp` (73 v6) + `assets/prompts/*.webp` (49 v7) — web-optimised result renders (max 1024px, q=86)
-- `assets/pf-v8-crest.png` (1024²) + `pf-v8-crest-{512,180,64,32}.png` + `pf-v8-crest.webp` — the original **PlayForge crest** (kept from v8) used for the header/footer/drawer logo, PNG favicon (`pf-v8-crest-64.png`), apple-touch (`pf-v8-crest-180.png`), OG badge and 512 Payhip profile. Legacy `playforge-logo.svg`, `playforge-logo-512.png`, `favicon.svg` stay in the folder unreferenced
-- `assets/playforge-og.png` — 1200×630 OG/Twitter card: the v7 light white&blue card with the crest mark (`scripts/render_v9_og.py`) + 953 · 494 · 318 · 25 · 116
+- `assets/pf-icon-v9.png` (1024², transparent corners) + `pf-icon-v9-{512,180,64,32}.png` + `pf-icon-v9.webp` — the PlayForge v9 icon: bright royal-blue → cyan gradient rounded square, bold white geometric anvil silhouette + one small diamond spark (no play button, no text, no ornament) — header/footer/drawer logo, PNG favicon (`pf-icon-v9-64.png`), apple-touch (`pf-icon-v9-180.png`), OG mark and 512 Payhip profile. Legacy `playforge-logo.svg`, `playforge-logo-512.png`, `favicon.svg` stay in the folder unreferenced; the v8 crest files were removed
+- `assets/playforge-og.png` — 1200×630 OG/Twitter card in the v9 dark hero style (`assets/playforge-hero-banner.webp` key art + `pf-icon-v9` + `Build Games with AI. / Ship Faster.` + 953 verified items chip, no text/icon overlap), rendered by `scripts/render_v9_og.py`; `og:image` / `twitter:image` carry the cache buster `?v=20261224v9`
 - `assets/playforge-hero-banner.webp` — 1344×756 hero key art restored from commit `06a6943`
 - `assets/fonts/` — local OFL woff2: **Chakra Petch** 600/700 (display), **Inter** variable (body), **JetBrains Mono** variable (prompt/code) + OFL licence texts
 - `data/verification.json` (v2 URLs) · `data/verification-v7.json` · `data/test-results.json` · `data/test-results-v7.json` (Playwright smoke 36/36) · `data/test-results-v9.json` (Playwright smoke 41/41) · `data/prompts.v6.backup.json`
 - `scripts/` — `merge_v7.py` (idempotent v7 mega-merge), `verify_v7.py`, `smoke_v7.py`, `smoke_v9.py`, `render_brand_assets.py`, `render_v9_og.py`, `sync_prompts.py`, `merge_230.py`, `build_catalog.py`, `verify_links.py`, `playwright_test.py`, backups `catalog.v6.backup.json`, `catalog.v2-100.backup.json`
 - `VERIFICATION.md` — verification report (v3 → v5 → v7 → v8 → v9)
 
-### v9 — back to the original look, crest icon only (2026-12-24, $0, `images` CLI calls: 0)
+### v9 — back to the original look, new anvil+spark icon only (2026-12-24, $0, `images` CLI calls: 1)
 
 - **Design rollback to `06a6943`:** the dark-navy/cyan wireframe-anvil hero banner (`assets/playforge-hero-banner.webp`), hero scrim + grid, `Build Games with AI. Ship Faster.` headline, hero search and the three stacked CTAs (`Open Prompt Store →` · `Explore 494 AI Games →` · `Build your own →`) + the white & blue directory below are restored exactly as first published. All v7/v8 hero experiments (pure-CSS light hero, glass stack, v8 cinematic 3D theme, `Cinzel`, `pf-v8-hero-*`, `pf-v8-world-band`) are removed.
-- **Only the icon changed:** the v8 crest (`pf-v8-crest.webp`) is the header, footer and drawer logo; favicon `pf-v8-crest-64.png`, apple-touch `pf-v8-crest-180.png`; the OG card is the v7 light card with the crest mark.
+- **Only the icon changed:** the new v9 icon (`pf-icon-v9.webp`, generated once with the `images` CLI) — simplified bright royal-blue→cyan gradient rounded square with a bold white geometric anvil + one small diamond spark (no play button, no text) — is the header, footer and drawer logo; favicon `pf-icon-v9-64.png`, apple-touch `pf-icon-v9-180.png`; the OG card is the v9 dark hero-banner card with the v9 icon mark (`?v=20261224v9` cache buster). The v8 crest files were removed (as were the v8 hero art and Cinzel font).
 - **Latest data & honesty kept:** 953 verified items — 494 AI games, 318 prompts (122 real renders), 25 Pro Guides (`data/guides.json` + Pro Guides tab), 116 resources (tools 68); every number is rendered live from JSON. Payhip links (`PlayForgeHQ`, `NzGsu` $0, `PTIcu` $9, `zLbO6` $19, `pOawm` $39) + “Payhip store live · Stripe payout activation pending” notice unchanged; paid `prompt_en: null`; EN mode 0 Hangul; 0 external requests.
 
 ### v7 — mega merge (2026-12-24, $0, `images` CLI calls: 0)
@@ -55,7 +55,7 @@ and **116 Build Your Own resources** — AI game platforms 14, dev toolkits 68 (
 cd projects/ai-game-atlas
 python3 scripts/merge_v7.py           # idempotent: rebuilds catalog.json, prompts.json, guides.json, assets/prompts/*.webp from the backups + research
 python3 scripts/merge_v7.py --check   # compare in memory vs disk
-python3 scripts/render_v9_og.py       # re-render the v9 OG card (v7 light card + crest mark) (Playwright)
+python3 scripts/render_v9_og.py       # re-render the v9 OG card (hero banner + pf-icon-v9, dark v9 style) (Playwright)
 python3 scripts/verify_v7.py          # Python integrity checks → data/verification-v7.json (20/20)
 python3 scripts/smoke_v9.py           # Playwright smoke → data/test-results-v9.json (41/41) + live-v9-*.png screenshots
 ```
