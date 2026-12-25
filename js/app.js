@@ -38,10 +38,6 @@ const I18N = {
     "hero.ctaSecondary": "Build your own",
     "hero.ctaPrompts": "Open Prompt Store",
     "hero.ctaGuides": "Pro Guides",
-    "hero.ctaFree": "Free Sample 10",
-    "hero.kicker": "Arcane Game Forge",
-    "wb.eyebrow": "Forged in the Arcane",
-    "wb.title": "Every great game starts with a spark.",
     "hero.trust": "{verified} verified · {games} AI games · {prompts} prompts · {guides} pro guides · {resources} resources · 0 trackers",
     "hero.chipPrompts": "Prompts",
     "hero.chipPromptsSub": "60 categories · {images} renders",
@@ -323,10 +319,6 @@ const I18N = {
     "hero.ctaSecondary": "직접 만들어 보기",
     "hero.ctaPrompts": "프롬프트 스토어 열기",
     "hero.ctaGuides": "Pro 가이드",
-    "hero.ctaFree": "무료 샘플 10개",
-    "hero.kicker": "아케인 게임 포지",
-    "wb.eyebrow": "아케인 대장간에서 벼려낸",
-    "wb.title": "모든 위대한 게임은 불꽃 하나에서 시작된다.",
     "hero.trust": "검증 {verified} · AI 게임 {games} · 프롬프트 {prompts} · Pro 가이드 {guides} · 리소스 {resources} · 트래커 0개",
     "hero.chipPrompts": "프롬프트",
     "hero.chipPromptsSub": "60 카테고리 · 렌더 {images}장",
@@ -1875,135 +1867,6 @@ function setLang(lang) {
   if (state.promptDrawerId) renderPromptDrawer();
 }
 
-/* ───────────── v8 cinematic hero: ember particles · 3D tilt · parallax · scroll reveal ───────────── */
-const V8 = (() => {
-  const reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-
-  function startEmbers() {
-    const cv = $("#heroEmbers");
-    const hero = $(".hero");
-    if (!cv || !hero || reduce || !cv.getContext) return;
-    const ctx = cv.getContext("2d");
-    if (!ctx) return;
-    const mobile = window.matchMedia("(max-width: 720px)").matches;
-    const COUNT = mobile ? 26 : 76;
-    let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const COLORS = ["255,196,107", "125,211,252", "253,230,138", "147,197,253"];
-    const P = [];
-    function size() {
-      const r = cv.getBoundingClientRect();
-      w = r.width; h = r.height;
-      cv.width = Math.max(1, Math.round(w * dpr));
-      cv.height = Math.max(1, Math.round(h * dpr));
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    function spawn(init) {
-      const ember = Math.random() < 0.64;
-      return {
-        x: w * (0.42 + Math.random() * 0.62),
-        y: init ? Math.random() * h : h + 10,
-        r: ember ? 0.8 + Math.random() * 2.0 : 0.6 + Math.random() * 1.2,
-        vy: -(0.16 + Math.random() * 0.5) * (ember ? 1 : 0.72),
-        vx: (Math.random() - 0.5) * 0.3,
-        a: 0.22 + Math.random() * 0.6,
-        tw: Math.random() * Math.PI * 2,
-        c: ember ? COLORS[Math.random() < 0.5 ? 0 : 2] : COLORS[Math.random() < 0.5 ? 1 : 3],
-      };
-    }
-    size();
-    for (let i = 0; i < COUNT; i++) P.push(spawn(true));
-    let visible = true, raf = 0, last = 0;
-    function tick(t) {
-      raf = 0;
-      if (!visible) return;
-      const dt = Math.min(48, t - last) / 16.67;
-      last = t;
-      ctx.clearRect(0, 0, w, h);
-      ctx.globalCompositeOperation = "lighter";
-      for (let i = 0; i < P.length; i++) {
-        const p = P[i];
-        p.x += p.vx * dt + Math.sin((t * 0.001 + p.tw) * 0.7) * 0.16 * dt;
-        p.y += p.vy * dt;
-        p.tw += 0.03 * dt;
-        if (p.y < -14 || p.x < w * 0.28 || p.x > w + 14) P[i] = spawn(false);
-        const flick = 0.62 + 0.38 * Math.sin(p.tw * 1.7);
-        const rad = p.r * 3.4;
-        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, rad);
-        g.addColorStop(0, "rgba(" + p.c + "," + (p.a * flick).toFixed(3) + ")");
-        g.addColorStop(0.34, "rgba(" + p.c + "," + (p.a * flick * 0.34).toFixed(3) + ")");
-        g.addColorStop(1, "rgba(" + p.c + ",0)");
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, rad, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.globalCompositeOperation = "source-over";
-      raf = requestAnimationFrame(tick);
-    }
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver((es) => {
-        visible = es[0].isIntersecting;
-        if (visible && !raf) { last = performance.now(); raf = requestAnimationFrame(tick); }
-      }, { threshold: 0.02 }).observe(hero);
-    }
-    window.addEventListener("resize", () => { size(); }, { passive: true });
-    last = performance.now();
-    raf = requestAnimationFrame(tick);
-  }
-
-  function startParallax() {
-    const hero = $(".hero");
-    if (!hero || reduce) return;
-    const bg = $("#heroBg");
-    const relic = $("#heroRelic");
-    const tilt = $("#heroTilt");
-    const isTouch = window.matchMedia("(hover: none)").matches;
-    let tx = 0, ty = 0, cx = 0, cy = 0, sy = 0, csy = 0, raf = 0;
-    const near = (a, b) => Math.abs(a - b) < 0.001;
-    function apply() {
-      raf = 0;
-      cx += (tx - cx) * 0.14;
-      cy += (ty - cy) * 0.14;
-      csy += (sy - csy) * 0.2;
-      if (near(tx, cx) && near(ty, cy) && Math.abs(sy - csy) < 0.05) { cx = tx; cy = ty; csy = sy; }
-      if (bg) bg.style.transform = "translate3d(" + (cx * -10).toFixed(2) + "px," + (cy * -7 - csy * 0.14).toFixed(2) + "px,0) scale(1.07)";
-      if (relic) relic.style.transform = "translate3d(" + (cx * 16).toFixed(2) + "px,calc(-47% + " + (cy * 11 - csy * 0.06).toFixed(2) + "px),0)";
-      if (tilt) tilt.style.transform = "perspective(1100px) rotateX(" + (cy * -6).toFixed(2) + "deg) rotateY(" + (cx * 8).toFixed(2) + "deg)";
-      if (!near(tx, cx) || !near(ty, cy) || Math.abs(sy - csy) >= 0.05) raf = requestAnimationFrame(apply);
-    }
-    function kick() { if (!raf) raf = requestAnimationFrame(apply); }
-    if (!isTouch) {
-      hero.addEventListener("pointermove", (e) => {
-        const r = hero.getBoundingClientRect();
-        tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
-        ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
-        kick();
-      }, { passive: true });
-      hero.addEventListener("pointerleave", () => { tx = 0; ty = 0; kick(); });
-    }
-    window.addEventListener("scroll", () => { sy = Math.min(window.scrollY, 700); kick(); }, { passive: true });
-  }
-
-  function startReveal() {
-    const targets = $$(".section-head, .kpi-strip, .mega-tabs, .toolbar, .ps-banner, .ps-notice, .ps-packs, .ps-taxonomy, .pg-banner, .pg-taxonomy, .ribbon, .cat-grid, .navy-head, .navy-grid, .studio-grid, .world-band .wb-inner, .result-bar");
-    targets.forEach((el) => el.classList.add("reveal"));
-    if (reduce || !("IntersectionObserver" in window)) { targets.forEach((el) => el.classList.add("in")); return; }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, { rootMargin: "0px 0px -4% 0px", threshold: 0.04 });
-    targets.forEach((el) => io.observe(el));
-  }
-
-  function boot() {
-    try { startEmbers(); } catch (e) {}
-    try { startParallax(); } catch (e) {}
-    try { startReveal(); } catch (e) {}
-  }
-  return { boot };
-})();
-
 /* ───────────── Init ───────────── */
 function bindEvents() {
   $$(".lang-btn").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
@@ -2182,7 +2045,6 @@ async function init() {
   renderStudio();
   renderSection();
   bindEvents();
-  V8.boot();
   document.documentElement.dataset.ready = "true";
 }
 init();
