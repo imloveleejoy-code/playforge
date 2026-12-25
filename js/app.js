@@ -212,7 +212,7 @@ const I18N = {
     "ribbon.text": "Explore our studio's tools, audio & starter packs",
     "ribbon.link": "Explore",
     "dir.eyebrow": "The directory",
-    "dir.title": "AI indie games first",
+    "dir.title": "AI Indie Games",
     "dir.note": "Curated hub for AI-made indie games — verified Dec 24, 2026. Every game here is AI-native or AI-disclosed; the other shelves are for building your own.",
     "dir.searchLabel": "Search entries",
     "dir.searchPlaceholder": "Search by name, tag or use case…",
@@ -250,27 +250,40 @@ const I18N = {
     "navy.p3b": "A curated hub for AI-made indie games — not a claim to list every game ever made. Each entry states how AI was used, and the catalog keeps growing from one JSON file.",
     "navy.p4t": "Know a game we missed?",
     "navy.p4b": "The catalog is a single open file. Ask Pickle to add an AI-made indie game and it lands in the next update with the same checks.",
-    "studio.eyebrow": "Built by our studio",
-    "studio.title": "More from the same makers",
-    "studio.sub": "Independent tools and starter packs we design and run ourselves — for people making their own games.",
-    "studio.us": "Made by us",
+    "studio.eyebrow": "Featured ecosystem",
+    "studio.title": "Featured Tools & Packs",
+    "studio.sub": "Selected tools, utilities, and starter packs for indie game creators.",
+    "studio.sponsor": "Sponsor a slot →",
+    "studio.note": "Includes house products operated by PlayForge.",
     "studio.live": "Live",
     "studio.soon": "Coming soon",
     "studio.p1n": "MCPlix Hub",
+    "studio.p1b": "MCP Tool",
     "studio.p1d": "11 live MCP utilities for AI agents.",
     "studio.p1a": "Open",
     "studio.p2n": "FlopDesk",
+    "studio.p2b": "Starter Pack",
     "studio.p2d": "Creator starter packs · Coming soon.",
     "studio.p2a": "Preview",
     "studio.p3n": "Receipt Ledger",
+    "studio.p3b": "Free App",
     "studio.p3d": "Private US receipt & tax organiser.",
     "studio.p3a": "Open",
     "studio.p4n": "Review Collector Guard",
-    "studio.p4d": "FTC, Google and Yelp review-request compliance MCP. Joyleestudio creator assets & BGM · Coming soon.",
+    "studio.p4b": "Compliance",
+    "studio.p4d": "FTC, Google & Yelp review-request compliance MCP.",
     "studio.p4a": "View on GitHub",
     "studio.p5n": "PlayForge Prompt Packs",
-    "studio.p5d": "105 game-dev prompts — 4 packs on Payhip, from a free sample to the complete library.",
+    "studio.p5b": "Prompt Pack",
+    "studio.p5d": "318 game-dev prompts (122 renders) — 4 packs on Payhip, from a free sample to the complete library.",
     "studio.p5a": "View on Payhip",
+    "slim.mcplixTitle": "Deterministic MCP tools for AI agents",
+    "slim.mcplixText": "Compact JSON receipts, 3 free calls a day — 11 live utilities.",
+    "slim.mcplixCta": "Explore MCP Tools",
+    "slim.flopdeskTitle": "Retro toolkits & starter packs for creators",
+    "slim.flopdeskText": "10 tiny MCP tools, no card needed.",
+    "slim.flopdeskCta": "Preview Packs · Coming soon",
+    "drawer.imageCredit": "Image from official store page",
     "drawer.close": "Close",
     "drawer.bestFor": "Best for",
     "drawer.aiDisclosure": "AI disclosure",
@@ -493,7 +506,7 @@ const I18N = {
     "ribbon.text": "우리 스튜디오의 도구, 오디오, 스타터 팩을 둘러보세요",
     "ribbon.link": "둘러보기",
     "dir.eyebrow": "디렉터리",
-    "dir.title": "AI 인디게임부터 먼저",
+    "dir.title": "AI 인디게임",
     "dir.note": "AI로 만든 인디게임 큐레이션 허브 — 2026년 12월 24일 검증. 게임 항목은 모두 AI 네이티브이거나 AI 활용을 공지한 게임이고, 나머지 선반은 직접 만들기 위한 곳이에요.",
     "dir.searchLabel": "항목 검색",
     "dir.searchPlaceholder": "이름, 태그, 쓰는 상황으로 검색…",
@@ -531,27 +544,40 @@ const I18N = {
     "navy.p3b": "세상 모든 게임을 다 담았다는 주장이 아니라, AI로 만든 인디게임 큐레이션 허브입니다. 항목마다 AI를 어떻게 썼는지 적었고, JSON 파일 하나로 계속 늘어나요.",
     "navy.p4t": "빠진 게임을 아시나요?",
     "navy.p4b": "카탈로그는 열린 파일 하나입니다. 피클에게 AI로 만든 인디게임을 말해 주면 같은 검증을 거쳐 다음 업데이트에 들어가요.",
-    "studio.eyebrow": "우리 스튜디오 제품",
-    "studio.title": "같은 제작팀의 다른 도구",
-    "studio.sub": "직접 게임을 만드는 분들을 위해 저희가 기획하고 운영하는 독립 도구와 스타터 팩입니다.",
-    "studio.us": "Made by us",
+    "studio.eyebrow": "추천 에코시스템",
+    "studio.title": "주요 도구 & 스타터 팩",
+    "studio.sub": "인디 게임 크리에이터를 위한 엄선된 도구, 유틸리티, 스타터 팩.",
+    "studio.sponsor": "슬롯 후원 →",
+    "studio.note": "PlayForge 운영 자사 제품 포함",
     "studio.live": "라이브",
     "studio.soon": "준비 중",
     "studio.p1n": "MCPlix Hub",
+    "studio.p1b": "MCP 툴",
     "studio.p1d": "AI 에이전트를 위한 라이브 MCP 유틸 11종.",
     "studio.p1a": "열기",
     "studio.p2n": "FlopDesk",
+    "studio.p2b": "스타터 팩",
     "studio.p2d": "크리에이터 스타터 팩 · 준비 중.",
     "studio.p2a": "미리보기",
     "studio.p3n": "Receipt Ledger",
+    "studio.p3b": "무료 앱",
     "studio.p3d": "미국 영수증·세금 증빙 정리 도구(브라우저 안에서만 처리).",
     "studio.p3a": "열기",
     "studio.p4n": "Review Collector Guard",
-    "studio.p4d": "FTC·구글·옐프 리뷰 요청 규정을 검사하는 MCP. Joyleestudio 크리에이터 에셋·BGM · 준비 중.",
+    "studio.p4b": "컴플라이언스",
+    "studio.p4d": "FTC·구글·옐프 리뷰 요청 규정을 검사하는 MCP.",
     "studio.p4a": "GitHub에서 보기",
     "studio.p5n": "PlayForge Prompt Packs",
-    "studio.p5d": "게임 제작 프롬프트 105종 — 무료 샘플부터 전체 라이브러리까지 Payhip 4개 팩.",
+    "studio.p5b": "프롬프트 팩",
+    "studio.p5d": "게임 제작 프롬프트 318종(122 렌더) — 무료 샘플부터 전체 라이브러리까지 Payhip 4개 팩.",
     "studio.p5a": "Payhip에서 보기",
+    "slim.mcplixTitle": "AI 에이전트를 위한 결정적 MCP 도구",
+    "slim.mcplixText": "컴팩트 JSON 영수증, 하루 3회 무료 — 라이브 유틸 11종.",
+    "slim.mcplixCta": "MCP 도구 둘러보기",
+    "slim.flopdeskTitle": "크리에이터를 위한 레트로 툴킷 & 스타터 팩",
+    "slim.flopdeskText": "작은 MCP 도구 10종, 카드 등록 필요 없음.",
+    "slim.flopdeskCta": "팩 미리보기 · 준비 중",
+    "drawer.imageCredit": "공식 스토어 페이지에서 제공한 이미지",
     "drawer.close": "닫기",
     "drawer.bestFor": "이럴 때 좋아요",
     "drawer.aiDisclosure": "AI 활용 고지",
@@ -586,12 +612,23 @@ const CAT_ICONS = {
 };
 
 const STUDIO = [
-  { key: "p1", url: "https://imloveleejoy-code.github.io/joyleestudio-tools/", status: "live" },
-  { key: "p2", url: "https://imloveleejoy-code.github.io/flopdesk/", status: "soon" },
-  { key: "p3", url: "https://imloveleejoy-code.github.io/receipt-ledger/", status: "live" },
-  { key: "p4", url: "https://github.com/imloveleejoy-code/review-collector-guard-mcp", status: "live" },
-  { key: "p5", url: "https://payhip.com/PlayForgeHQ", status: "live" },
+  { key: "p1", url: "https://imloveleejoy-code.github.io/joyleestudio-tools/", status: "live", img: "assets/promo-mcplix.webp" },
+  { key: "p2", url: "https://imloveleejoy-code.github.io/flopdesk/", status: "soon", img: "assets/promo-flopdesk.webp" },
+  { key: "p3", url: "https://imloveleejoy-code.github.io/receipt-ledger/", status: "live", img: "assets/promo-receipt-ledger.webp" },
+  { key: "p4", url: "https://github.com/imloveleejoy-code/review-collector-guard-mcp", status: "live", img: "assets/promo-review-collector.webp" },
+  { key: "p5", url: "https://payhip.com/PlayForgeHQ", status: "live", img: "assets/promo-playforge.webp" },
 ];
+
+/* Platform glyphs for the dark-navy fallback thumbnail (when no official image exists / fails to load) */
+const PLATFORM_ICONS = {
+  Steam: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><circle cx="9" cy="15.2" r="2"/><path d="M10.6 13.9 15.5 11"/><circle cx="16" cy="10" r="1.6"/><path d="M4 13.2 8.8 14.8"/></svg>',
+  "itch.io": '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9.5v5M6 10.5l2 2 2-2M14 10.5h3M14 13.5h3"/></svg>',
+  Mobile: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 18.5h3"/><path d="M9.5 7h5M9.5 10h5"/></svg>',
+  Roblox: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.2" y="4.2" width="15.6" height="15.6" rx="3" transform="rotate(12 12 12)"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.2" transform="rotate(12 12 12)"/></svg>',
+  Browser: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M3 12h18M12 2.8c2.8 2.6 4.2 5.7 4.2 9.2s-1.4 6.6-4.2 9.2c-2.8-2.6-4.2-5.7-4.2-9.2S9.2 5.4 12 2.8Z"/></svg>',
+  YouTube: '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10.2 9.2 4.8 2.8-4.8 2.8V9.2Z"/></svg>',
+};
+const platIcon = (p) => PLATFORM_ICONS[p] || PLATFORM_ICONS.Browser;
 
 /* Payhip store — real product URLs (store live · Stripe payout activation pending) */
 const PAYHIP = {
@@ -924,10 +961,28 @@ function starBtn(it, cls) {
   return `<button type="button" class="${cls}${on ? " is-fav" : ""}" data-fav="${esc(it.id)}" aria-pressed="${on}" aria-label="${esc(t(on ? "card.saved" : "card.save"))}: ${esc(it.title)}"><span class="star-ico" aria-hidden="true">★</span></button>`;
 }
 
+function thumbFallback(it) {
+  return `<span class="thumb-fb-inner">${platIcon(it.platform)}<span class="thumb-fb-name">${esc(it.platform || "Game")}</span></span>`;
+}
+
+/* v10 — official 16:9 thumbnail on every AI indie game card (hotlinked from the official page, never generated).
+   No image or a failed load falls back to a clean navy/blue platform graphic (never a broken-image icon). */
+function thumbHTML(it) {
+  if (it.category !== "ai_games") return "";
+  if (!it.thumb_url) return `<div class="card-thumb is-fallback">${thumbFallback(it)}</div>`;
+  const fit = it.thumb_fit === "contain" ? " is-contain" : "";
+  return `<div class="card-thumb${fit}">
+      <img src="${esc(it.thumb_url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').classList.add('is-broken');this.remove();">
+      <span class="thumb-fallback" aria-hidden="true">${thumbFallback(it)}</span>
+      ${it.platform ? `<span class="thumb-plat">${esc(it.platform)}</span>` : ""}
+    </div>`;
+}
+
 function cardHTML(it) {
   const tags = it.tags.slice(0, 4).map((tg) => `<span class="tag">${esc(tg)}</span>`).join("");
   const yearNote = it.year ? `<span class="card-meta">${it.year}</span>` : `<span class="card-meta">${esc(t("card.checked", { d: it.verified_date }))}</span>`;
   return `<article class="card" data-id="${esc(it.id)}">
+    ${thumbHTML(it)}
     <div class="card-top">
       <span class="chip chip-cat">${esc(catName(it.category))}</span>
       ${it.featured ? `<span class="chip-feat">${esc(t("card.featured"))}</span>` : ""}
@@ -1013,6 +1068,20 @@ function openDrawer(id) {
     pbadge.hidden = true;
   }
   $("#drawerTitle").textContent = it.title;
+  const dt = $("#drawerThumb");
+  const dtImg = $("#drawerThumbImg");
+  if (it.category === "ai_games" && it.thumb_url) {
+    dt.hidden = false;
+    dt.classList.toggle("is-contain", it.thumb_fit === "contain");
+    dtImg.onerror = () => { dt.hidden = true; };
+    dtImg.src = it.thumb_url;
+    dtImg.alt = it.title;
+    $("#drawerThumbCredit").textContent = t("drawer.imageCredit");
+  } else {
+    dt.hidden = true;
+    dtImg.onerror = null;
+    dtImg.removeAttribute("src");
+  }
   $("#drawerSummary").textContent = itemText(it, "summary");
   $("#drawerBest").textContent = itemText(it, "best_for");
   const dblock = $("#drawerDisclosureBlock");
@@ -1835,13 +1904,14 @@ function renderPromptDrawer() {
   }
 }
 
-/* ───────────── Studio cards ───────────── */
+/* ───────────── Studio cards (Featured Tools & Packs) ───────────── */
 function renderStudio() {
   $("#studioGrid").innerHTML = STUDIO.map((p) => {
     const soon = p.status === "soon";
     return `<article class="studio-card${soon ? " is-soon" : ""}">
+      <div class="studio-thumb"><img src="${esc(p.img)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
       <div class="studio-top">
-        <span class="pill-us">${esc(t("studio.us"))}</span>
+        <span class="pill-us">${esc(t("studio." + p.key + "b"))}</span>
         <span class="pill-status ${soon ? "pill-soon" : "pill-live"}">${esc(t(soon ? "studio.soon" : "studio.live"))}</span>
       </div>
       <h3>${esc(t("studio." + p.key + "n"))}</h3>
