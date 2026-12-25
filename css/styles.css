@@ -1275,8 +1275,8 @@ h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
 .studio-card:hover .studio-thumb img { transform: scale(1.04); }
 .studio-card .studio-top, .studio-card h3, .studio-card p, .studio-card .studio-open { padding-left: 18px; padding-right: 18px; }
 .studio-card .studio-top { margin-bottom: 10px; gap: 6px; }
-.studio-card .pill-us { font-size: 10px; padding: 3px 7px; letter-spacing: .08em; }
-.studio-card .pill-status { font-size: 10.5px; padding: 3px 7px; }
+.studio-card .pill-us { font-size: 9.5px; padding: 3px 6px; letter-spacing: .02em; }
+.studio-card .pill-status { font-size: 9.5px; padding: 3px 6px; }
 .studio-note {
   margin: 18px 0 0; padding-top: 12px; border-top: 1px dashed var(--line);
   font-size: 12px; color: var(--muted); letter-spacing: .01em;
