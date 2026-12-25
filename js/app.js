@@ -23,32 +23,48 @@ const I18N = {
     "a11y.platform": "Platform filter",
     "nav.games": "AI Games",
     "nav.prompts": "Prompt Store",
+    "nav.guides": "Pro Guides",
     "nav.build": "Build Your Own",
     "nav.studio": "Studio",
     "nav.cta": "Browse AI games",
-    "hero.eyebrow": "AI Game Creation Hub · 100% Original Prompts",
+    "hero.eyebrow": "{verified} verified items · 100% original prompts",
     "hero.title1": "Build Games with AI.",
     "hero.title2": "Ship Faster.",
-    "hero.sub": "Your dedicated hub for AI game development — 105 tested prompts (73 visual renders), 64 tools/assets/creators, and 258 real AI indie games shipped worldwide.",
+    "hero.sub": "Your dedicated hub for AI game development — {verified} verified items: {games} AI indie games, {prompts} game-dev prompts with {images} real renders, {guides} deep pro guides and {resources} tools, assets & creators.",
     "hero.searchLabel": "Search AI games, prompts and tools",
     "hero.searchPlaceholder": "Search AI games, prompts, tools, creators…",
     "hero.searchBtn": "Search",
-    "hero.ctaPrimary": "Explore 258 AI Games",
+    "hero.ctaPrimary": "Explore {games} AI Games",
     "hero.ctaSecondary": "Build your own",
     "hero.ctaPrompts": "Open Prompt Store",
-    "hero.trust": "{games} AI indie games & demos · {total} hand-checked links · {prompts} game prompts · 0 trackers",
+    "hero.ctaGuides": "Pro Guides",
+    "hero.trust": "{verified} verified items · {games} AI games · {prompts} prompts · {guides} pro guides · {resources} resources · 0 trackers",
+    "hero.chipPrompts": "Prompts",
+    "hero.chipPromptsSub": "60 categories · {images} renders",
+    "hero.chipGuides": "Pro guides",
+    "hero.chipGuidesSub": "{steps} steps · {sources} sources",
+    "hero.chipGames": "AI games",
+    "hero.chipGamesSub": "6 platforms",
+    "hero.chipResources": "Resources",
+    "hero.chipResourcesSub": "tools · assets · creators",
     "hero.chip1": "AI-built roguelite · 2026",
     "hero.chip2": "AI dialogue game · 2026",
     "hero.chip3": "World model · 2026",
     "hero.chip4": "AI-coded browser game",
-    "kpi.entries": "Verified entries",
-    "kpi.entriesSub": "Hand-checked, live links",
+    "kpi.entries": "Verified items",
+    "kpi.entriesSub": "Games + prompts + pro guides",
     "kpi.games": "AI indie games",
     "kpi.gamesSub": "Across {platforms} platforms",
     "kpi.free": "Free or open source",
     "kpi.freeSub": "No paywall to start",
     "kpi.checked": "Links checked",
     "kpi.checkedSub": "HTTP-verified Dec 24, 2026",
+    "kpi.prompts": "Game prompts",
+    "kpi.promptsSub": "60 categories · {images} real renders",
+    "kpi.guides": "Pro guides",
+    "kpi.guidesSub": "{steps} steps · {sources} verified sources",
+    "kpi.resources": "Resources",
+    "kpi.resourcesSub": "Tools, assets & creators · 100% checked",
     "cat.eyebrow": "Build your own",
     "cat.title": "Everything you need to make your own AI game",
     "cat.sub": "Four shelves that take you from prompt to playable — AI platforms, dev toolkits, asset packs and the creators to follow.",
@@ -67,19 +83,25 @@ const I18N = {
     "mega.games": "AI Indie Games",
     "mega.gamesSub": "Verified games & demos",
     "mega.prompts": "Prompt Store",
-    "mega.promptsSub": "60 categories · real previews",
+    "mega.promptsSub": "60 categories · 122 real renders",
+    "mega.guides": "Pro Guides",
+    "mega.guidesSub": "155 steps · 33 prompt templates · verified sources",
     "mega.build": "Build Your Own",
     "mega.buildSub": "Platforms, toolkits, assets, creators",
     "head.build.eyebrow": "Build your own",
     "head.build.title": "Platforms, toolkits, assets & creators",
-    "head.build.note": "64 hand-checked resources in four shelves — AI game platforms, dev toolkits, asset stores and YouTube creators. Pick a shelf or browse all 64.",
+    "head.build.note": "{resources} hand-checked resources in four shelves — AI game platforms, dev toolkits (including 52 advanced MCP servers & agent stacks), asset stores and YouTube creators. Pick a shelf or browse all {resources}.",
     "head.prompts.eyebrow": "Prompt Store",
     "head.prompts.title": "Game-ready prompts, with real previews",
-    "head.prompts.note": "105 original prompts across 60 categories — 78 templates + 27 fully re-authored upgrades, all commercially usable. 10 free samples copy in one click; paid prompts stay locked here and ship in the PlayForge Prompt Packs on Payhip.",
-    "footer.linkPrompts": "Prompt Store (105 prompts)",
-    "ps.bannerEyebrow": "Game Prompt Store · 105 prompts · 60 categories",
+    "head.prompts.note": "318 original prompts across 60 categories — 105 v2 templates + 213 new v3 originals, all commercially usable. 10 free samples copy in one click; paid prompts stay locked here and ship in the PlayForge Prompt Packs on Payhip.",
+    "head.guides.eyebrow": "Pro Guides",
+    "head.guides.title": "Deep guides, step by step, source-checked",
+    "head.guides.note": "25 advanced guides in five tracks (A–E) — 155 steps, 33 copyable prompt templates, 86 pitfalls and 86 unique source links all verified HTTP 200 on Dec 24, 2026.",
+    "footer.linkPrompts": "Prompt Store (318 prompts)",
+    "footer.linkGuides": "Pro Guides (25 deep guides)",
+    "ps.bannerEyebrow": "Game Prompt Store · 318 prompts · 60 categories",
     "ps.bannerTitle": "Ready-to-paste prompts with real result previews",
-    "ps.bannerText": "105 original prompts written by our studio — 78 templates + 27 fully re-authored upgrades — sorted by the game-dev workflow, from skill VFX to store art.",
+    "ps.bannerText": "318 original prompts written by our studio — 105 from v2 plus 213 brand-new v3 templates across all 10 categories, 122 real result renders, sorted by the game-dev workflow from skill VFX to store art.",
     "ps.notice": "Payhip store live · Stripe payout activation pending — Free Sample 10 ($0), Pack 01 · Starter $9, Pack 02 · Art & UI $19, Pack 03 · Complete $39. Free samples copy in one click today; paid packs open on Payhip once Stripe goes live.",
     "ps.payhipFree": "Free Sample 10",
     "ps.payhipBrowse": "Browse Packs on Payhip",
@@ -152,6 +174,39 @@ const I18N = {
     "pd.ratio": "Aspect",
     "pd.output": "Output",
     "pd.verified": "Verified {d}",
+    "pd.plannedNote": "New in v7 · this expansion pack is planned — checkout opens on Payhip once Stripe goes live.",
+    "pg.bannerEyebrow": "PlayForge Pro · {guides} deep guides · {steps} steps",
+    "pg.bannerTitle": "Deep, source-checked guides for shipping AI-made games",
+    "pg.bannerText": "25 advanced guides across 5 tracks (A–E): end-to-end pipelines, art consistency, code & AI NPCs, sound / store / legal, and real postmortems — with step-by-step accordions, 33 copyable prompt templates and 86 verified source links.",
+    "pg.stats.guides": "guides",
+    "pg.stats.steps": "steps",
+    "pg.stats.prompts": "prompt templates",
+    "pg.stats.pitfalls": "pitfalls avoided",
+    "pg.stats.sources": "sources · HTTP 200",
+    "pg.allCats": "All guides",
+    "pg.levelAll": "All levels",
+    "pg.level.beginner": "Beginner",
+    "pg.level.intermediate": "Intermediate",
+    "pg.level.advanced": "Advanced",
+    "pg.searchLabel": "Search guides",
+    "pg.searchPlaceholder": "Search guides, tools, steps…",
+    "pg.results": "Showing <b>{shown}</b> of <b>{total}</b> guides",
+    "pg.clear": "Clear filters",
+    "pg.emptyBody": "Try another keyword, category or level.",
+    "pg.readMin": "{n} min read",
+    "pg.stepsShort": "steps",
+    "pg.promptsShort": "prompts",
+    "pg.sourcesShort": "sources",
+    "pg.outcome": "What you get",
+    "pg.steps": "Step-by-step",
+    "pg.prompts": "Prompt templates",
+    "pg.pitfalls": "Pitfalls to avoid",
+    "pg.facts": "Measured facts & numbers",
+    "pg.tools": "Tools",
+    "pg.sources": "Sources · verified HTTP 200",
+    "pg.copy": "Copy",
+    "pg.copied": "Copied ✓",
+    "pg.sourceNote": "Every source link was checked live on Dec 24, 2026 and returned HTTP 200.",
     "ribbon.tag": "From our studio",
     "ribbon.lead": "Inspired to make your own AI game?",
     "ribbon.text": "Explore our studio's tools, audio & starter packs",
@@ -225,7 +280,7 @@ const I18N = {
     "drawer.open": "Open official site",
     "drawer.save": "Save to favourites",
     "drawer.saved": "Saved",
-    "footer.tagline": "PlayForge is the AI Game Creation Hub — 105 tested game-dev prompts, 64 tools, assets & creators, and 258 real AI indie games shipped worldwide. Build Games with AI.",
+    "footer.tagline": "PlayForge is the AI Game Creation Hub — 318 game-dev prompts, 25 pro guides, 116 tools, assets & creators, and 494 real AI indie games shipped worldwide: 953 verified items. Build Games with AI.",
     "footer.col1": "Categories",
     "footer.linkAssets": "Asset stores & packs",
     "footer.linkTools": "Dev toolkits & hubs",
@@ -249,32 +304,48 @@ const I18N = {
     "a11y.platform": "플랫폼 필터",
     "nav.games": "AI 게임",
     "nav.prompts": "프롬프트 스토어",
+    "nav.guides": "Pro 가이드",
     "nav.build": "직접 만들기",
     "nav.studio": "스튜디오",
     "nav.cta": "AI 게임 보기",
-    "hero.eyebrow": "AI 게임 제작 허브 · 100% 오리지널 프롬프트",
+    "hero.eyebrow": "검증 항목 {verified}개 · 100% 오리지널 프롬프트",
     "hero.title1": "AI로 게임을 만들고,",
     "hero.title2": "더 빠르게 출시하세요.",
-    "hero.sub": "AI 게임 개발을 위한 전문 허브 — 검증된 프롬프트 105종(결과 렌더 73장), 도구·에셋·크리에이터 64곳, 전 세계에 출시된 실제 AI 인디게임 258개를 한곳에 담았어요.",
+    "hero.sub": "AI 게임 개발을 위한 전문 허브 — 검증 항목 {verified}개: AI 인디게임 {games}개, 실제 결과 렌더 {images}장이 있는 게임 프롬프트 {prompts}종, 심화 Pro 가이드 {guides}편, 도구·에셋·크리에이터 {resources}곳을 한곳에 담았어요.",
     "hero.searchLabel": "AI 게임·프롬프트·툴 검색",
     "hero.searchPlaceholder": "AI 게임, 프롬프트, 툴, 크리에이터 검색…",
     "hero.searchBtn": "검색",
-    "hero.ctaPrimary": "AI 게임 258개 보기",
+    "hero.ctaPrimary": "AI 게임 {games}개 보기",
     "hero.ctaSecondary": "직접 만들어 보기",
     "hero.ctaPrompts": "프롬프트 스토어 열기",
-    "hero.trust": "AI 인디게임·데모 {games}개 · 직접 확인한 링크 {total}개 · 게임 프롬프트 {prompts}종 · 트래커 0개",
+    "hero.ctaGuides": "Pro 가이드",
+    "hero.trust": "검증 항목 {verified}개 · AI 게임 {games}개 · 프롬프트 {prompts}종 · Pro 가이드 {guides}편 · 리소스 {resources}곳 · 트래커 0개",
+    "hero.chipPrompts": "프롬프트",
+    "hero.chipPromptsSub": "60 카테고리 · 렌더 {images}장",
+    "hero.chipGuides": "Pro 가이드",
+    "hero.chipGuidesSub": "{steps}단계 · 출처 {sources}개",
+    "hero.chipGames": "AI 게임",
+    "hero.chipGamesSub": "6개 플랫폼",
+    "hero.chipResources": "리소스",
+    "hero.chipResourcesSub": "툴 · 에셋 · 크리에이터",
     "hero.chip1": "AI 제작 로그라이트 · 2026",
     "hero.chip2": "AI 대화 게임 · 2026",
     "hero.chip3": "월드 모델 · 2026",
     "hero.chip4": "AI 코딩 브라우저 게임",
     "kpi.entries": "검증된 항목",
-    "kpi.entriesSub": "하나씩 열어 확인한 링크",
+    "kpi.entriesSub": "게임 + 프롬프트 + Pro 가이드",
     "kpi.games": "AI 인디게임",
     "kpi.gamesSub": "{platforms}개 플랫폼 수록",
     "kpi.free": "무료·오픈소스",
     "kpi.freeSub": "돈 안 내고 시작 가능",
     "kpi.checked": "링크 검증",
     "kpi.checkedSub": "2026년 12월 24일 HTTP 확인",
+    "kpi.prompts": "게임 프롬프트",
+    "kpi.promptsSub": "60 카테고리 · 실제 렌더 {images}장",
+    "kpi.guides": "Pro 가이드",
+    "kpi.guidesSub": "{steps}단계 · 검증 출처 {sources}개",
+    "kpi.resources": "리소스",
+    "kpi.resourcesSub": "툴·에셋·크리에이터 · 100% 확인",
     "cat.eyebrow": "직접 만들기",
     "cat.title": "내 AI 게임을 만들기 위한 모든 것",
     "cat.sub": "프롬프트에서 플레이 가능한 게임까지 — AI 플랫폼, 개발 툴킷, 에셋 팩, 그리고 팔로우할 크리에이터 네 갈래.",
@@ -293,19 +364,25 @@ const I18N = {
     "mega.games": "AI 인디게임",
     "mega.gamesSub": "검증된 게임 & 데모",
     "mega.prompts": "프롬프트 스토어",
-    "mega.promptsSub": "60 카테고리 · 실제 결과 미리보기",
+    "mega.promptsSub": "60 카테고리 · 실제 렌더 122장",
+    "mega.guides": "Pro 가이드",
+    "mega.guidesSub": "155단계 · 프롬프트 33 · 검증 출처",
     "mega.build": "직접 만들기",
     "mega.buildSub": "플랫폼 · 툴킷 · 에셋 · 크리에이터",
     "head.build.eyebrow": "직접 만들기",
     "head.build.title": "만드는 데 필요한 플랫폼·툴킷·에셋·크리에이터",
-    "head.build.note": "네 선반에 담긴 직접 확인한 자료 64개 — AI 게임 플랫폼, 개발 툴킷, 에셋 스토어, 유튜브 크리에이터. 선반을 고르거나 64개 전체를 둘러보세요.",
+    "head.build.note": "네 선반에 담긴 직접 확인한 리소스 {resources}곳 — AI 게임 플랫폼, 개발 툴킷(고급 MCP 서버·에이전트 스택 52종 포함), 에셋 스토어, 유튜브 크리에이터. 선반을 고르거나 {resources}곳 전체를 둘러보세요.",
     "head.prompts.eyebrow": "프롬프트 스토어",
     "head.prompts.title": "실제 결과 이미지로 미리 보는 게임 제작 프롬프트",
-    "head.prompts.note": "60개 카테고리 오리지널 프롬프트 105종 — 템플릿 78종 + 전면 재작성 업그레이드 27종, 전부 상업 이용 가능. 무료 샘플 10종은 1클릭 복사, 유료 프롬프트는 이 페이지에선 잠겨 있고 Payhip의 PlayForge Prompt Packs로 받아요.",
-    "footer.linkPrompts": "프롬프트 스토어 (105종)",
-    "ps.bannerEyebrow": "게임 프롬프트 스토어 · 105종 · 60 카테고리",
+    "head.prompts.note": "60개 카테고리 오리지널 프롬프트 318종 — v2 105종 + v3 신규 213종, 전부 상업 이용 가능. 무료 샘플 10종은 1클릭 복사, 유료 프롬프트는 이 페이지에선 잠겨 있고 Payhip의 PlayForge Prompt Packs로 받아요.",
+    "head.guides.eyebrow": "Pro 가이드",
+    "head.guides.title": "단계별로 따라가는, 출처 검증된 심화 가이드",
+    "head.guides.note": "A~E 5개 트랙 심화 가이드 25편 — 155단계, 복사 가능한 프롬프트 템플릿 33개, 실수 방지 86개, 고유 출처 86개 전부 2026년 12월 24일 HTTP 200 확인.",
+    "footer.linkPrompts": "프롬프트 스토어 (318종)",
+    "footer.linkGuides": "Pro 가이드 (심화 25편)",
+    "ps.bannerEyebrow": "게임 프롬프트 스토어 · 318종 · 60 카테고리",
     "ps.bannerTitle": "실제 결과 이미지와 함께, 바로 붙여 쓰는 게임 제작 프롬프트",
-    "ps.bannerText": "우리 스튜디오가 직접 쓴 오리지널 프롬프트 105종 — 템플릿 78종 + 전면 재작성 업그레이드 27종 — 스킬 이펙트부터 스토어 아트까지 게임 제작 순서대로 정리했어요.",
+    "ps.bannerText": "우리 스튜디오가 직접 쓴 오리지널 프롬프트 318종 — v2 105종 + v3 신규 213종, 실제 결과 렌더 122장 — 스킬 이펙트부터 스토어 아트까지 게임 제작 순서대로 정리했어요.",
     "ps.notice": "Payhip 스토어 라이브 · Stripe 정산 활성화 대기 중 — 무료 샘플 10종($0), Pack 01 · Starter $9, Pack 02 · Art & UI $19, Pack 03 · Complete $39. 무료 샘플 10종은 지금 1클릭 복사돼요. 유료 팩은 Stripe가 활성화되면 Payhip에서 바로 결제돼요.",
     "ps.payhipFree": "무료 샘플 10종",
     "ps.payhipBrowse": "Payhip에서 팩 보기",
@@ -378,6 +455,39 @@ const I18N = {
     "pd.ratio": "비율",
     "pd.output": "출력",
     "pd.verified": "검증 {d}",
+    "pd.plannedNote": "v7 신규 확장 팩 — Stripe 활성화 후 Payhip 결제가 열려요(준비 중).",
+    "pg.bannerEyebrow": "PlayForge Pro · 심화 가이드 {guides}편 · {steps}단계",
+    "pg.bannerTitle": "AI로 게임을 출시까지 끌고 가는, 출처 검증된 심화 가이드",
+    "pg.bannerText": "5개 트랙(A~E) 심화 가이드 25편 — 엔드투엔드 파이프라인, 아트 일관성, 코드·AI NPC, 사운드·스토어·법적 출시, 실제 출시 후기. 단계별 아코디언, 복사 가능한 프롬프트 템플릿 33개, HTTP 200 검증 출처 86개를 담았어요.",
+    "pg.stats.guides": "가이드",
+    "pg.stats.steps": "단계",
+    "pg.stats.prompts": "프롬프트 템플릿",
+    "pg.stats.pitfalls": "실수 방지",
+    "pg.stats.sources": "출처 · HTTP 200",
+    "pg.allCats": "전체 가이드",
+    "pg.levelAll": "모든 난이도",
+    "pg.level.beginner": "입문",
+    "pg.level.intermediate": "중급",
+    "pg.level.advanced": "고급",
+    "pg.searchLabel": "가이드 검색",
+    "pg.searchPlaceholder": "가이드, 도구, 단계 검색…",
+    "pg.results": "전체 <b>{total}</b>편 중 <b>{shown}</b>편 표시",
+    "pg.clear": "필터 지우기",
+    "pg.emptyBody": "다른 검색어, 카테고리, 난이도로 찾아보세요.",
+    "pg.readMin": "{n}분 읽기",
+    "pg.stepsShort": "단계",
+    "pg.promptsShort": "프롬프트",
+    "pg.sourcesShort": "출처",
+    "pg.outcome": "무엇을 얻나요",
+    "pg.steps": "단계별 따라하기",
+    "pg.prompts": "프롬프트 템플릿",
+    "pg.pitfalls": "실수 방지",
+    "pg.facts": "실측 수치·사실",
+    "pg.tools": "도구",
+    "pg.sources": "출처 · HTTP 200 검증",
+    "pg.copy": "복사",
+    "pg.copied": "복사됨 ✓",
+    "pg.sourceNote": "모든 출처 링크는 2026년 12월 24일 직접 열어 HTTP 200을 확인했습니다.",
     "ribbon.tag": "우리 스튜디오에서",
     "ribbon.lead": "내 AI 게임도 만들어 보고 싶다면?",
     "ribbon.text": "우리 스튜디오의 도구, 오디오, 스타터 팩을 둘러보세요",
@@ -451,7 +561,7 @@ const I18N = {
     "drawer.open": "공식 사이트 열기",
     "drawer.save": "즐겨찾기 저장",
     "drawer.saved": "저장됨",
-    "footer.tagline": "PlayForge는 AI로 게임을 만드는 전문 허브 — 검증된 게임 개발 프롬프트 105종, 도구·에셋·크리에이터 64곳, 실제 AI 인디게임 258개. AI로 게임을 만들고 더 빠르게 출시하세요.",
+    "footer.tagline": "PlayForge는 AI로 게임을 만드는 전문 허브 — 게임 개발 프롬프트 318종, 심화 Pro 가이드 25편, 도구·에셋·크리에이터 116곳, 실제 AI 인디게임 494개: 검증 항목 953개. AI로 게임을 만들고 더 빠르게 출시하세요.",
     "footer.col1": "카테고리",
     "footer.linkAssets": "에셋 스토어 & 팩",
     "footer.linkTools": "개발 툴킷 & 허브",
@@ -511,7 +621,8 @@ const state = {
   lang: "en",
   data: null,
   prompts: null,        // data/prompts.json (Prompt Store)
-  scope: "games",       // "games" | "all" | "build" | "prompts"
+  guides: null,         // data/guides.json (Pro Guides)
+  scope: "games",       // "games" | "all" | "build" | "prompts" | "guides"
   cat: DEFAULT_CAT,
   platform: "all",
   pricing: "all",
@@ -534,6 +645,14 @@ const ps = {
   model: "all",
   q: "",
   shown: PS_PAGE,
+};
+
+const pg = {
+  cat: "all",
+  level: "all",
+  q: "",
+  open: new Set(),      // expanded guide cards
+  steps: new Set(),     // expanded step accordions (guideId::index)
 };
 
 const STYLE_LABELS = {
@@ -586,15 +705,26 @@ function applyI18n() {
   document.documentElement.lang = state.lang;
   document.title = t("doc.title", { brand: BRAND });
   $$(".brand-name").forEach((el) => { el.textContent = BRAND; });
+  const items = state.data ? state.data.items : [];
+  const games = items.filter((i) => i.category === "ai_games");
+  const pmeta = state.prompts ? state.prompts.meta : null;
+  const gmeta = state.guides ? state.guides.meta : null;
+  const i18nVars = {
+    total: items.length,
+    cats: state.data ? state.data.meta.categories.length : 5,
+    games: games.length,
+    platforms: state.data ? new Set(games.filter((i) => i.platform).map((i) => i.platform)).size : PLATFORMS.length,
+    prompts: pmeta ? pmeta.total : 0,
+    images: pmeta ? pmeta.image_count : 0,
+    guides: gmeta ? gmeta.total_guides : 0,
+    steps: gmeta ? gmeta.total_steps : 0,
+    sources: gmeta ? gmeta.unique_sources : 0,
+    resources: items.filter((i) => i.category !== "ai_games").length,
+    verified: items.length + (pmeta ? pmeta.total : 0) + (gmeta ? gmeta.total_guides : 0),
+  };
   $$("[data-i18n]").forEach((el) => {
     const k = el.getAttribute("data-i18n");
-    const v = t(k, {
-      total: state.data ? state.data.items.length : 0,
-      cats: state.data ? state.data.meta.categories.length : 5,
-      games: state.data ? state.data.items.filter((i) => i.category === "ai_games").length : 0,
-      platforms: state.data ? new Set(state.data.items.filter((i) => i.category === "ai_games" && i.platform).map((i) => i.platform)).size : PLATFORMS.length,
-      prompts: state.prompts ? state.prompts.meta.total : 0,
-    });
+    const v = t(k, i18nVars);
     if (v !== undefined) el.textContent = v;
   });
   $$("[data-i18n-placeholder]").forEach((el) => el.setAttribute("placeholder", t(el.getAttribute("data-i18n-placeholder"))));
@@ -610,11 +740,20 @@ function applyI18n() {
 function renderKPI() {
   const items = state.data.items;
   const games = items.filter((i) => i.category === "ai_games");
-  const freeish = items.filter((i) => i.pricing === "free" || i.pricing === "open_source").length;
-  $("#kpiEntries").textContent = items.length;
-  $("#kpiGames").textContent = games.length;
-  $("#kpiFree").textContent = freeish;
-  $("#kpiChecked").textContent = "100%";
+  const promptsTotal = state.prompts ? state.prompts.meta.total : 0;
+  const guidesTotal = state.guides ? state.guides.meta.total_guides : 0;
+  const resources = items.filter((i) => i.category !== "ai_games").length;
+  const verified = items.length + promptsTotal + guidesTotal;
+  const set = (sel, v) => { const el = $(sel); if (el) el.textContent = v; };
+  set("#kpiEntries", verified);
+  set("#kpiGames", games.length);
+  set("#kpiPrompts", promptsTotal);
+  set("#kpiGuides", guidesTotal);
+  set("#kpiResources", resources);
+  set("#heroChipPrompts", promptsTotal);
+  set("#heroChipGuides", guidesTotal);
+  set("#heroChipGames", games.length);
+  set("#heroChipResources", resources);
 }
 
 function renderCatCards() {
@@ -935,10 +1074,12 @@ function scopeForCat(cat) {
 function renderMega() {
   if (!state.data) return;
   const p = state.prompts;
+  const g = state.guides;
   $("#megaGamesCount").textContent = state.data.items.filter((i) => i.category === DEFAULT_CAT).length;
   $("#megaPromptsCount").textContent = p ? p.meta.total : 0;
+  $("#megaGuidesCount").textContent = g ? g.meta.total_guides : 0;
   $("#megaBuildCount").textContent = state.data.items.filter((i) => i.category !== DEFAULT_CAT).length;
-  const active = state.scope === "prompts" ? "prompts" : state.scope === "build" ? "build" : state.scope === "games" ? "games" : null;
+  const active = state.scope === "prompts" ? "prompts" : state.scope === "guides" ? "guides" : state.scope === "build" ? "build" : state.scope === "games" ? "games" : null;
   $$(".mega-tab").forEach((b) => {
     const on = b.dataset.mega === active;
     b.classList.toggle("is-active", on);
@@ -947,7 +1088,7 @@ function renderMega() {
 }
 
 function renderHead() {
-  const base = state.scope === "prompts" ? "head.prompts" : state.scope === "build" ? "head.build" : "dir";
+  const base = state.scope === "prompts" ? "head.prompts" : state.scope === "guides" ? "head.guides" : state.scope === "build" ? "head.build" : "dir";
   const keys = base === "dir"
     ? { eyebrow: "dir.eyebrow", title: "dir.title", note: "dir.note" }
     : { eyebrow: base + ".eyebrow", title: base + ".title", note: base + ".note" };
@@ -958,8 +1099,10 @@ function renderHead() {
 
 function syncPanels() {
   const prompts = state.scope === "prompts";
-  $("#dirPanel").hidden = prompts;
+  const guides = state.scope === "guides";
+  $("#dirPanel").hidden = prompts || guides;
   $("#promptStore").hidden = !prompts;
+  $("#guidesPanel").hidden = !guides;
 }
 
 function renderDirectory() {
@@ -975,6 +1118,7 @@ function renderSection() {
   renderHead();
   syncPanels();
   if (state.scope === "prompts") renderPromptStore();
+  else if (state.scope === "guides") renderGuides();
   else renderDirectory();
 }
 
@@ -991,6 +1135,8 @@ function setCategory(cat, scroll) {
 function setMega(mega, scroll) {
   if (mega === "prompts") {
     state.scope = "prompts";
+  } else if (mega === "guides") {
+    state.scope = "guides";
   } else if (mega === "build") {
     state.scope = "build";
     state.cat = "all";
@@ -1284,6 +1430,212 @@ function psClearAll() {
   renderPromptStore();
 }
 
+/* ───────────── Pro Guides (data/guides.json) ───────────── */
+const pgGuide = (id) => (state.guides ? state.guides.items.find((g) => g.id === id) : null);
+const pgCat = (id) => (state.guides ? state.guides.meta.categories.find((c) => c.id === id) : null);
+
+function renderPgStats() {
+  const m = state.guides.meta;
+  const cells = [
+    [m.total_guides, t("pg.stats.guides")],
+    [m.total_steps, t("pg.stats.steps")],
+    [m.total_prompt_templates, t("pg.stats.prompts")],
+    [m.total_pitfalls, t("pg.stats.pitfalls")],
+    [m.unique_sources, t("pg.stats.sources")],
+  ];
+  $("#pgStats").innerHTML = cells.map(([n, l]) => `<div class="pg-stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+}
+
+function renderPgCatChips() {
+  const g = state.guides;
+  const total = g.items.length;
+  const cats = g.meta.categories;
+  const chip = (id, label, n, cls) => `<button type="button" class="pg-cat-chip${pg.cat === id ? " is-active" : ""}${cls ? " " + cls : ""}" data-pgcat="${esc(id)}" aria-pressed="${pg.cat === id}">${esc(label)}<span class="cnt">${n}</span></button>`;
+  $("#pgCatChips").innerHTML =
+    chip("all", t("pg.allCats"), total, "is-all") +
+    cats.map((c) => chip(c.id, `${c.id} · ${state.lang === "ko" ? c.name_ko : c.name_en}`, c.count)).join("");
+  $$("[data-pgcat]", $("#pgCatChips")).forEach((b) =>
+    b.addEventListener("click", () => {
+      pg.cat = b.dataset.pgcat;
+      renderGuides();
+    })
+  );
+}
+
+function renderPgLevelChips() {
+  const g = state.guides;
+  const counts = g.meta.level_counts || {};
+  const levels = ["beginner", "intermediate", "advanced"];
+  const chip = (id, label, n) => `<button type="button" class="chip${pg.level === id ? " is-active" : ""}" data-pglevel="${esc(id)}" aria-pressed="${pg.level === id}">${esc(label)}<span class="chip-count">${n}</span></button>`;
+  $("#pgLevelChips").innerHTML =
+    chip("all", t("pg.levelAll"), g.items.length) +
+    levels.map((lv) => chip(lv, t("pg.level." + lv), counts[lv] || 0)).join("");
+  $$("[data-pglevel]", $("#pgLevelChips")).forEach((b) =>
+    b.addEventListener("click", () => {
+      pg.level = b.dataset.pglevel;
+      renderGuides();
+    })
+  );
+}
+
+function pgFiltered() {
+  const tokens = pg.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return state.guides.items.filter((g) => {
+    if (pg.cat !== "all" && g.category !== pg.cat) return false;
+    if (pg.level !== "all" && g.level !== pg.level) return false;
+    if (tokens.length) {
+      const hay = [
+        g.id, g.title_en, g.title_ko, g.hook_en, g.hook_ko, g.outcome_en, g.outcome_ko,
+        (g.tags || []).join(" "), (g.tools || []).join(" "),
+        (g.steps || []).map((s) => `${s.title_en} ${s.title_ko} ${s.detail_en} ${s.detail_ko}`).join(" "),
+        (g.prompt_templates || []).map((p) => `${p.title_en} ${p.title_ko} ${p.body}`).join(" "),
+        (g.pitfalls || []).map((p) => `${p.en} ${p.ko}`).join(" "),
+      ].join(" ").toLowerCase();
+      if (!tokens.every((tk) => hay.includes(tk))) return false;
+    }
+    return true;
+  });
+}
+
+function guideCardHTML(g) {
+  const ko = state.lang === "ko";
+  const c = pgCat(g.category);
+  const open = pg.open.has(g.id);
+  const title = ko ? g.title_ko : g.title_en;
+  const hook = ko ? g.hook_ko : g.hook_en;
+  const outcome = ko ? g.outcome_ko : g.outcome_en;
+  const catName = c ? (ko ? c.name_ko : c.name_en) : g.category;
+  const catColor = { A: "#2563EB", B: "#0891B2", C: "#4F46E5", D: "#0D9488", E: "#C2410C" }[g.category] || "#2563EB";
+  const steps = (g.steps || []).map((st, i) => {
+    const key = `${g.id}::${i}`;
+    const so = pg.steps.has(key);
+    const stTitle = ko ? st.title_ko : st.title_en;
+    const stDetail = ko ? st.detail_ko : st.detail_en;
+    return `<li class="pg-step${so ? " is-open" : ""}">
+      <button type="button" class="pg-step-btn" data-gstep="${esc(key)}" aria-expanded="${so}">
+        <span class="pg-step-n">${String(i + 1).padStart(2, "0")}</span>
+        <span class="pg-step-title">${esc(stTitle)}</span>
+        <span class="pg-chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="pg-step-body"${so ? "" : " hidden"}>${esc(stDetail)}</div>
+    </li>`;
+  }).join("");
+  const pts = (g.prompt_templates || []).map((pt, i) => {
+    const key = `${g.id}::pt::${i}`;
+    const ptTitle = ko ? pt.title_ko : pt.title_en;
+    return `<div class="pg-pt">
+      <div class="pg-pt-head">
+        <span class="pg-pt-title">${esc(ptTitle)}</span>
+        <button type="button" class="pg-copy" data-gcopy="${esc(key)}">${COPY_ICON}<span>${esc(t("pg.copy"))}</span></button>
+      </div>
+      <pre class="pg-pt-body">${esc(pt.body)}</pre>
+    </div>`;
+  }).join("");
+  const facts = (g.facts || []).map((f) => `<div class="pg-fact"><span class="pg-fact-k">${esc(ko ? f.label_ko : f.label_en)}</span><span class="pg-fact-v">${esc(f.value)}</span></div>`).join("");
+  const sources = (g.sources || []).map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} <span aria-hidden="true">↗</span></a><span class="pg-src-badge">HTTP ${esc(s.http_status)}</span></li>`).join("");
+
+  const body = open ? `<div class="pg-body">
+    <div class="pg-outcome"><span class="pg-outcome-k">${esc(t("pg.outcome"))}</span><p>${esc(outcome)}</p></div>
+    <div class="pg-sec">
+      <h4>${esc(t("pg.steps"))} <span class="pg-sec-n">${g.steps.length}</span></h4>
+      <ol class="pg-steps">${steps}</ol>
+    </div>
+    ${g.prompt_templates && g.prompt_templates.length ? `<div class="pg-sec">
+      <h4>${esc(t("pg.prompts"))} <span class="pg-sec-n">${g.prompt_templates.length}</span></h4>
+      <div class="pg-pt-list">${pts}</div>
+    </div>` : ""}
+    <div class="pg-sec">
+      <h4>${esc(t("pg.pitfalls"))} <span class="pg-sec-n">${g.pitfalls.length}</span></h4>
+      <ul class="pg-pitfalls">${(g.pitfalls || []).map((p) => `<li>${esc(ko ? p.ko : p.en)}</li>`).join("")}</ul>
+    </div>
+    ${g.facts && g.facts.length ? `<div class="pg-sec"><h4>${esc(t("pg.facts"))}</h4><div class="pg-facts">${facts}</div></div>` : ""}
+    ${g.tools && g.tools.length ? `<div class="pg-sec"><h4>${esc(t("pg.tools"))}</h4><div class="tag-row">${g.tools.map((tl) => `<span class="tag">${esc(tl)}</span>`).join("")}</div></div>` : ""}
+    <div class="pg-sec">
+      <h4>${esc(t("pg.sources"))} <span class="pg-sec-n">${g.sources.length}</span></h4>
+      <ul class="pg-sources">${sources}</ul>
+      <p class="pg-source-note">${esc(t("pg.sourceNote"))}</p>
+    </div>
+  </div>` : "";
+
+  return `<article class="pg-card${open ? " is-open" : ""}" data-gid="${esc(g.id)}" style="--pg-accent:${catColor}">
+    <button type="button" class="pg-head" data-gtoggle="${esc(g.id)}" aria-expanded="${open}">
+      <span class="pg-head-top">
+        <span class="pg-chip is-cat">${esc(g.category)} · ${esc(catName)}</span>
+        <span class="pg-chip is-level is-${esc(g.level)}">${esc(t("pg.level." + g.level))}</span>
+        <span class="pg-chip is-read">${esc(t("pg.readMin", { n: g.read_min }))}</span>
+        <span class="pg-head-stats">${g.steps.length} ${esc(t("pg.stepsShort"))} · ${g.prompt_templates.length} ${esc(t("pg.promptsShort"))} · ${g.sources.length} ${esc(t("pg.sourcesShort"))}</span>
+      </span>
+      <span class="pg-title">${esc(title)}</span>
+      <span class="pg-hook">${esc(hook)}</span>
+      <span class="pg-chev-lg" aria-hidden="true">▾</span>
+    </button>
+    ${body}
+  </article>`;
+}
+
+function bindGuideCardEvents() {
+  const list = $("#pgList");
+  $$("[data-gtoggle]", list).forEach((b) =>
+    b.addEventListener("click", () => {
+      const id = b.dataset.gtoggle;
+      if (pg.open.has(id)) pg.open.delete(id);
+      else pg.open.add(id);
+      renderGuidesGrid();
+    })
+  );
+  $$("[data-gstep]", list).forEach((b) =>
+    b.addEventListener("click", () => {
+      const key = b.dataset.gstep;
+      if (pg.steps.has(key)) pg.steps.delete(key);
+      else pg.steps.add(key);
+      renderGuidesGrid();
+    })
+  );
+  $$("[data-gcopy]", list).forEach((b) =>
+    b.addEventListener("click", async () => {
+      const [gid, , idx] = b.dataset.gcopy.split("::");
+      const g = pgGuide(gid);
+      const pt = g && g.prompt_templates[Number(idx)];
+      if (!pt) return;
+      const ok = await copyText(pt.body);
+      showToast(t(ok ? "pg.copied" : "ps.copyFail"));
+      const span = b.querySelector("span");
+      if (ok && span) {
+        span.textContent = t("pg.copied");
+        window.setTimeout(() => { span.textContent = t("pg.copy"); }, 1600);
+      }
+    })
+  );
+}
+
+function renderGuidesGrid() {
+  if (!state.guides) return;
+  const list = pgFiltered();
+  const total = state.guides.items.length;
+  $("#pgList").innerHTML = list.map(guideCardHTML).join("");
+  $("#pgResultCount").innerHTML = t("pg.results", { shown: list.length, total });
+  $("#pgEmpty").hidden = list.length !== 0;
+  $("#pgClear").hidden = !(pg.cat !== "all" || pg.level !== "all" || pg.q.trim());
+  bindGuideCardEvents();
+}
+
+function renderGuides() {
+  if (!state.guides) return;
+  renderPgStats();
+  renderPgCatChips();
+  renderPgLevelChips();
+  renderGuidesGrid();
+}
+
+function pgClearAll() {
+  pg.cat = "all";
+  pg.level = "all";
+  pg.q = "";
+  const inp = $("#pgSearch");
+  if (inp) inp.value = "";
+  renderGuides();
+}
+
 /* ───────────── Copy + toast ───────────── */
 let toastTimer = null;
 function showToast(msg) {
@@ -1439,13 +1791,22 @@ function renderPromptDrawer() {
 
   const pack = $("#pDrawerPackBlock");
   if (it.pack_id) {
-    const pk = payhipPackFor(it);
     pack.hidden = false;
-    $("#pDrawerPack").innerHTML =
-      `<span class="pd-pack-name">${esc(t(pk.nameKey))} — ${esc(pk.price)}</span>` +
-      `<span class="pd-pack-meta">${esc(t(pk.metaKey))}</span>` +
-      `<a class="pd-pack-link" href="${esc(pk.url)}" target="_blank" rel="noopener noreferrer">${esc(t("pd.packView"))} <span aria-hidden="true">↗</span></a>` +
-      `<span class="pd-pack-note">${esc(t("pd.packPending"))}</span>`;
+    if (it.v3) {
+      // v7 expansion packs are planned: show the real pack name/price, no Payhip link yet
+      const nm = L === "ko" ? (it.pack_title_ko || it.pack_title_en) : (it.pack_title_en || it.pack_title_ko);
+      const price = it.pack_price_usd != null ? money(it.pack_price_usd) : "";
+      $("#pDrawerPack").innerHTML =
+        `<span class="pd-pack-name">${esc(nm)}${price ? " — " + esc(price) : ""}</span>` +
+        `<span class="pd-pack-meta">${esc(t("pd.plannedNote"))}</span>`;
+    } else {
+      const pk = payhipPackFor(it);
+      $("#pDrawerPack").innerHTML =
+        `<span class="pd-pack-name">${esc(t(pk.nameKey))} — ${esc(pk.price)}</span>` +
+        `<span class="pd-pack-meta">${esc(t(pk.metaKey))}</span>` +
+        `<a class="pd-pack-link" href="${esc(pk.url)}" target="_blank" rel="noopener noreferrer">${esc(t("pd.packView"))} <span aria-hidden="true">↗</span></a>` +
+        `<span class="pd-pack-note">${esc(t("pd.packPending"))}</span>`;
+    }
   } else {
     pack.hidden = true;
   }
@@ -1526,7 +1887,7 @@ function bindEvents() {
     $("#dirSearch").value = state.q;
     state.savedOnly = false;
     state.shown = PAGE_SIZE;
-    if (state.scope === "prompts" || state.scope === "build") {
+    if (state.scope === "prompts" || state.scope === "build" || state.scope === "guides") {
       state.scope = "all";
       state.cat = "all";
       renderSection();
@@ -1625,6 +1986,14 @@ function bindEvents() {
   });
   $("#psClear").addEventListener("click", psClearAll);
   $("#psEmptyClear").addEventListener("click", psClearAll);
+
+  // ── Pro Guides controls ──
+  $("#pgSearch").addEventListener("input", (e) => {
+    pg.q = e.target.value;
+    renderGuidesGrid();
+  });
+  $("#pgClear").addEventListener("click", pgClearAll);
+  $("#pgEmptyClear").addEventListener("click", pgClearAll);
   $("#pDrawerClose").addEventListener("click", closePromptDrawer);
   $("#pDrawerOverlay").addEventListener("click", closePromptDrawer);
   $("#pDrawerCopy").addEventListener("click", () => {
@@ -1656,6 +2025,12 @@ async function init() {
     if (pres.ok) state.prompts = await pres.json();
   } catch (e) {
     state.prompts = null;
+  }
+  try {
+    const gres = await fetch("data/guides.json");
+    if (gres.ok) state.guides = await gres.json();
+  } catch (e) {
+    state.guides = null;
   }
 
   $$(".view-btn").forEach((x) => {
