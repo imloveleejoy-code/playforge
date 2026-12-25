@@ -4,9 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PlayForge — the AI Game Creation Hub. 953 verified items: 494 AI indie games, 318 game-dev prompts (122 real renders, 60 categories), 25 deep pro guides and 116 tools, assets &amp; creators. 100% original prompts, zero trackers.">
-  <meta name="theme-color" content="#081022">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/playforge-logo-512.png">
+  <meta name="theme-color" content="#060d1c">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/pf-v8-crest-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/pf-v8-crest-64.png">
+  <link rel="apple-touch-icon" href="assets/pf-v8-crest-180.png">
+  <link rel="preload" as="image" href="assets/pf-v8-hero-bg.webp" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Cinzel-Variable.woff2" crossorigin>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PlayForge">
   <meta property="og:title" content="PlayForge — AI Game Creation Hub &amp; Game-Dev Prompt Store">
@@ -29,7 +32,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="PlayForge home">
-        <img class="brand-mark" src="assets/playforge-logo.svg" alt="" width="36" height="36">
+        <img class="brand-mark" src="assets/pf-v8-crest-64.png" alt="" width="40" height="40">
         <span class="brand-name" id="brandName">PlayForge</span>
       </a>
 
@@ -52,12 +55,24 @@
   </header>
 
   <main>
-    <!-- ───────────── HERO ───────────── -->
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero-mesh" aria-hidden="true"></div>
-      <div class="hero-grid-bg" aria-hidden="true"></div>
+    <!-- ───────────── HERO · 5-layer cinematic parallax (v8) ───────────── -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-stage" aria-hidden="true">
+        <div class="h-layer h-bg" id="heroBg"></div>
+        <div class="h-layer h-aurora"></div>
+        <canvas class="h-embers" id="heroEmbers"></canvas>
+        <div class="h-layer h-relic" id="heroRelic"><img src="assets/pf-v8-hero-relic.webp" alt="" width="864" height="1152" decoding="async"></div>
+        <div class="h-layer h-vignette"></div>
+      </div>
       <div class="container hero-inner">
         <div class="hero-copy">
+          <div class="hero-sigil">
+            <img class="hero-crest" src="assets/pf-v8-crest.webp" alt="" width="84" height="84">
+            <div class="hero-sigil-text">
+              <span class="hero-wordmark">PlayForge</span>
+              <span class="hero-sigil-sub" data-i18n="hero.kicker">Arcane Game Forge</span>
+            </div>
+          </div>
           <p class="eyebrow hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">953 verified items · 100% original prompts</span></p>
           <h1 id="heroTitle" class="hero-title">
             <span data-i18n="hero.title1">Build Games with AI.</span>
@@ -75,8 +90,9 @@
           </form>
 
           <div class="hero-cta-row">
-            <a class="btn btn-primary btn-lg hero-cta-main" href="#directory" id="heroPromptsLink" data-mega-jump="prompts"><span data-i18n="hero.ctaPrompts">Open Prompt Store</span><span aria-hidden="true"> →</span></a>
-            <a class="btn btn-ghost btn-lg" href="#directory" data-mega-jump="games"><span data-i18n="hero.ctaPrimary">Explore 494 AI Games</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ember btn-lg hero-cta-main" id="heroFreeSample" href="https://payhip.com/b/NzGsu" target="_blank" rel="noopener noreferrer"><span data-i18n="hero.ctaFree">Free Sample 10</span><span aria-hidden="true"> ↗</span></a>
+            <a class="btn btn-ice btn-lg" href="#directory" data-mega-jump="games"><span data-i18n="hero.ctaPrimary">Explore 494 AI Games</span><span aria-hidden="true"> →</span></a>
+            <a class="btn btn-ghost btn-lg" href="#directory" id="heroPromptsLink" data-mega-jump="prompts"><span data-i18n="hero.ctaPrompts">Open Prompt Store</span><span aria-hidden="true"> →</span></a>
             <a class="btn btn-ghost btn-lg" href="#directory" data-mega-jump="guides"><span data-i18n="hero.ctaGuides">Pro Guides</span><span aria-hidden="true"> →</span></a>
             <a class="btn btn-ghost btn-lg" href="#categories" id="heroBuildLink"><span data-i18n="hero.ctaSecondary">Build your own</span><span aria-hidden="true"> →</span></a>
           </div>
@@ -86,16 +102,21 @@
 
         <div class="hero-visual" aria-hidden="true">
           <div class="hero-glow"></div>
-          <div class="stack">
-            <div class="stack-card sc-1"></div>
-            <div class="stack-card sc-2"></div>
-            <div class="stack-card sc-3"></div>
-            <div class="stack-card sc-4"></div>
-            <div class="stack-card sc-front">
-              <div class="sc-top"><span class="sc-dot"></span><span class="sc-dot"></span><span class="sc-dot"></span></div>
-              <div class="sc-line w70"></div>
-              <div class="sc-line w45"></div>
-              <div class="sc-tiles"><span></span><span></span><span></span><span></span></div>
+          <div class="hv-tilt" id="heroTilt">
+            <div class="hv-frame">
+              <div class="hv-corners"></div>
+              <div class="stack">
+                <div class="stack-card sc-1"></div>
+                <div class="stack-card sc-2"></div>
+                <div class="stack-card sc-3"></div>
+                <div class="stack-card sc-4"></div>
+                <div class="stack-card sc-front">
+                  <div class="sc-top"><span class="sc-dot"></span><span class="sc-dot"></span><span class="sc-dot"></span></div>
+                  <div class="sc-line w70"></div>
+                  <div class="sc-line w45"></div>
+                  <div class="sc-tiles"><span></span><span></span><span></span><span></span></div>
+                </div>
+              </div>
             </div>
           </div>
           <div class="float-chip chip-1"><span class="chip-ico i-blue" id="heroChipPrompts">318</span><span><b data-i18n="hero.chipPrompts">Prompts</b><small data-i18n="hero.chipPromptsSub">60 categories · 122 renders</small></span></div>
@@ -371,6 +392,18 @@
       </div>
     </section>
 
+    <!-- ───────────── WORLD BAND (seamless EIGIS-style transition) ───────────── -->
+    <section class="world-band" aria-labelledby="wbTitle">
+      <div class="wb-img" aria-hidden="true"></div>
+      <div class="wb-fog wb-fog-top" aria-hidden="true"></div>
+      <div class="wb-fog wb-fog-bot" aria-hidden="true"></div>
+      <div class="container wb-inner">
+        <img class="wb-crest" src="assets/pf-v8-crest.webp" alt="" width="78" height="78" loading="lazy" decoding="async">
+        <p class="wb-eyebrow" data-i18n="wb.eyebrow">Forged in the Arcane</p>
+        <h2 id="wbTitle" class="wb-title" data-i18n="wb.title">Every great game starts with a spark.</h2>
+      </div>
+    </section>
+
     <!-- ───────────── SLIM RIBBON (right under the AI games grid) ───────────── -->
     <section class="ribbon-wrap" aria-label="From our studio">
       <div class="container">
@@ -443,7 +476,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a class="brand" href="#top">
-          <img class="brand-mark" src="assets/playforge-logo.svg" alt="" width="36" height="36">
+          <img class="brand-mark" src="assets/pf-v8-crest-64.png" alt="" width="40" height="40">
           <span class="brand-name">PlayForge</span>
         </a>
         <p data-i18n="footer.tagline">PlayForge is the AI Game Creation Hub — 318 game-dev prompts, 25 pro guides, 116 tools, assets &amp; creators, and 494 real AI indie games shipped worldwide: 953 verified items. Build Games with AI.</p>
@@ -479,7 +512,7 @@
         <span class="chip chip-cat" id="pDrawerTop"></span>
         <span class="chip chip-plat" id="pDrawerSub"></span>
       </div>
-      <span class="drawer-brand" aria-hidden="true"><img src="assets/playforge-logo.svg" alt="" width="18" height="18"><span>PlayForge</span></span>
+      <span class="drawer-brand" aria-hidden="true"><img src="assets/pf-v8-crest-64.png" alt="" width="22" height="22"><span>PlayForge</span></span>
       <button type="button" class="icon-btn" id="pDrawerClose" data-i18n-aria="drawer.close" aria-label="Close">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
@@ -552,7 +585,7 @@
         <span class="chip chip-cat" id="drawerCategory"></span>
         <span class="chip chip-plat" id="drawerPlatform" hidden></span>
       </div>
-      <span class="drawer-brand" aria-hidden="true"><img src="assets/playforge-logo.svg" alt="" width="18" height="18"><span>PlayForge</span></span>
+      <span class="drawer-brand" aria-hidden="true"><img src="assets/pf-v8-crest-64.png" alt="" width="22" height="22"><span>PlayForge</span></span>
       <button type="button" class="icon-btn" id="drawerClose" data-i18n-aria="drawer.close" aria-label="Close">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
