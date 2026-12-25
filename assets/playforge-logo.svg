@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PlayForge">
+  <defs>
+    <linearGradient id="pf-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset=".52" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="pf-anvil" x1="18" y1="22" x2="46" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+    <linearGradient id="pf-spark" x1="46" y1="5" x2="54" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ECFEFF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <!-- badge body -->
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="#081022"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#pf-bg)" opacity=".97"/>
+  <!-- cut facets (sharp bevels) -->
+  <path d="M15.5 1.5h35a14 14 0 0 1 9.9 4.1L22 18.5 3.6 11.7A14 14 0 0 1 15.5 1.5Z" fill="#FFFFFF" opacity=".16"/>
+  <path d="M62.5 24.5v26a12 12 0 0 1-12 12H21.5l23.6-29.3 17.4-8.7Z" fill="#031024" opacity=".2"/>
+  <rect x="2.25" y="2.25" width="59.5" height="59.5" rx="13.25" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="1.5"/>
+  <!-- anvil with play cut -->
+  <path d="M8 23.5h47l-4.6 8.2h-8l4.1 5.6-7.1 5v5.6h12.6v7.4H12v-7.4h12.5v-5.6l-7.3-5 4.3-5.6h-8L8 23.5Z" fill="url(#pf-anvil)"/>
+  <path d="M27.6 34.9 39 41.1l-11.4 6.4V34.9Z" fill="#0B1B3F"/>
+  <!-- forge sparks -->
+  <path d="M50.2 6.6l1.75 4.75 4.75 1.75-4.75 1.75-1.75 4.75-1.75-4.75-4.75-1.75 4.75-1.75 1.75-4.75Z" fill="url(#pf-spark)"/>
+  <path d="M14.4 11.6l1.05 2.75 2.75 1.05-2.75 1.05-1.05 2.75-1.05-2.75-2.75-1.05 2.75-1.05 1.05-2.75Z" fill="#FFFFFF" opacity=".9"/>
+  <path d="M55 17.6l.75 1.95 1.95.75-1.95.75-.75 1.95-.75-1.95-1.95-.75 1.95-.75.75-1.95Z" fill="#A5F3FC" opacity=".95"/>
+</svg>
