@@ -14,7 +14,7 @@ const STORAGE = {
 /* ───────────── i18n ───────────── */
 const I18N = {
   en: {
-    "doc.title": "{brand} — AI Indie Game Hub & Game-Dev Prompt Store",
+    "doc.title": "{brand} — AI Game Creation Hub & Game-Dev Prompt Store",
     "a11y.skip": "Skip to directory",
     "a11y.lang": "Language",
     "a11y.view": "View",
@@ -26,14 +26,14 @@ const I18N = {
     "nav.build": "Build Your Own",
     "nav.studio": "Studio",
     "nav.cta": "Browse AI games",
-    "hero.eyebrow": "PlayForge · Curated worldwide · Link-checked Dec 24, 2026",
-    "hero.title1": "AI-made indie games,",
-    "hero.title2": "hand-checked & mapped.",
-    "hero.sub": "The curated hub for real indie games built with — or openly disclosing — AI: LLM-driven dialogue, AI-generated art, vibe-coded builds and world-model demos. Every link opened and verified, plus a 105-prompt game-dev Prompt Store and the platforms, toolkits, assets and creators to make your own.",
-    "hero.searchLabel": "Search AI indie games",
-    "hero.searchPlaceholder": "Search AI indie games, tools, creators…",
+    "hero.eyebrow": "AI Game Creation Hub · 100% Original Prompts",
+    "hero.title1": "Build Games with AI.",
+    "hero.title2": "Ship Faster.",
+    "hero.sub": "Your dedicated hub for AI game development — 105 tested prompts (73 visual renders), 64 tools/assets/creators, and 258 real AI indie games shipped worldwide.",
+    "hero.searchLabel": "Search AI games, prompts and tools",
+    "hero.searchPlaceholder": "Search AI games, prompts, tools, creators…",
     "hero.searchBtn": "Search",
-    "hero.ctaPrimary": "Browse AI indie games",
+    "hero.ctaPrimary": "Explore 258 AI Games",
     "hero.ctaSecondary": "Build your own",
     "hero.ctaPrompts": "Open Prompt Store",
     "hero.trust": "{games} AI indie games & demos · {total} hand-checked links · {prompts} game prompts · 0 trackers",
@@ -206,7 +206,7 @@ const I18N = {
     "drawer.open": "Open official site",
     "drawer.save": "Save to favourites",
     "drawer.saved": "Saved",
-    "footer.tagline": "A White & Blue curated hub for AI-made indie games — plus the platforms, toolkits, assets and creators to build your own.",
+    "footer.tagline": "PlayForge is the AI Game Creation Hub — 105 tested game-dev prompts, 64 tools, assets & creators, and 258 real AI indie games shipped worldwide. Build Games with AI.",
     "footer.col1": "Categories",
     "footer.linkAssets": "Asset stores & packs",
     "footer.linkTools": "Dev toolkits & hubs",
@@ -221,7 +221,7 @@ const I18N = {
     "footer.built": "Static site · one JSON catalog",
   },
   ko: {
-    "doc.title": "{brand} — AI 인디게임 허브 & 게임 개발 프롬프트 스토어",
+    "doc.title": "{brand} — AI 게임 제작 허브 & 게임 개발 프롬프트 스토어",
     "a11y.skip": "디렉터리로 건너뛰기",
     "a11y.lang": "언어",
     "a11y.view": "보기 방식",
@@ -233,16 +233,16 @@ const I18N = {
     "nav.build": "직접 만들기",
     "nav.studio": "스튜디오",
     "nav.cta": "AI 게임 보기",
-    "hero.eyebrow": "PlayForge · 전 세계 큐레이션 · 2026년 12월 24일 링크 검증",
-    "hero.title1": "AI로 만든 인디게임,",
-    "hero.title2": "하나씩 열어 확인하고 모았어요.",
-    "hero.sub": "AI로 만들었거나 AI 활용을 공개한 진짜 인디게임을 모은 큐레이션 허브예요. LLM 대화, AI 생성 아트, 바이브 코딩 빌드, 월드 모델 데모까지 — 모든 링크를 직접 열어 확인했고, 105종 게임 프롬프트 스토어와 직접 만들어 볼 수 있는 플랫폼·툴킷·에셋·크리에이터도 함께 담았어요.",
-    "hero.searchLabel": "AI 인디게임 검색",
-    "hero.searchPlaceholder": "AI 인디게임, 툴, 크리에이터 검색…",
+    "hero.eyebrow": "AI 게임 제작 허브 · 100% 오리지널 프롬프트",
+    "hero.title1": "AI로 게임을 만들고,",
+    "hero.title2": "더 빠르게 출시하세요.",
+    "hero.sub": "AI 게임 개발을 위한 전문 허브 — 검증된 프롬프트 105종(결과 렌더 73장), 도구·에셋·크리에이터 64곳, 전 세계에 출시된 실제 AI 인디게임 258개를 한곳에 담았어요.",
+    "hero.searchLabel": "AI 게임·프롬프트·툴 검색",
+    "hero.searchPlaceholder": "AI 게임, 프롬프트, 툴, 크리에이터 검색…",
     "hero.searchBtn": "검색",
-    "hero.ctaPrimary": "AI 인디게임 보기",
+    "hero.ctaPrimary": "AI 게임 258개 보기",
     "hero.ctaSecondary": "직접 만들어 보기",
-    "hero.ctaPrompts": "프롬프트 스토어 보기",
+    "hero.ctaPrompts": "프롬프트 스토어 열기",
     "hero.trust": "AI 인디게임·데모 {games}개 · 직접 확인한 링크 {total}개 · 게임 프롬프트 {prompts}종 · 트래커 0개",
     "hero.chip1": "AI 제작 로그라이트 · 2026",
     "hero.chip2": "AI 대화 게임 · 2026",
@@ -413,7 +413,7 @@ const I18N = {
     "drawer.open": "공식 사이트 열기",
     "drawer.save": "즐겨찾기 저장",
     "drawer.saved": "저장됨",
-    "footer.tagline": "AI로 만든 인디게임과, 직접 만들기 위한 플랫폼·툴킷·에셋·크리에이터를 담은 화이트 & 블루 큐레이션 허브.",
+    "footer.tagline": "PlayForge는 AI로 게임을 만드는 전문 허브 — 검증된 게임 개발 프롬프트 105종, 도구·에셋·크리에이터 64곳, 실제 AI 인디게임 258개. AI로 게임을 만들고 더 빠르게 출시하세요.",
     "footer.col1": "카테고리",
     "footer.linkAssets": "에셋 스토어 & 팩",
     "footer.linkTools": "개발 툴킷 & 허브",
@@ -810,6 +810,7 @@ function openDrawer(id) {
   const pbadge = $("#drawerPlatform");
   if (it.platform) {
     pbadge.textContent = it.platform;
+    pbadge.dataset.platform = it.platform;
     pbadge.hidden = false;
   } else {
     pbadge.hidden = true;
