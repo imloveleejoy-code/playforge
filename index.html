@@ -125,7 +125,7 @@
         <div class="section-head dir-head">
           <div>
             <p class="eyebrow" id="dirEyebrow" data-i18n="dir.eyebrow">The directory</p>
-            <h2 id="dirTitle" data-i18n="dir.title">AI indie games first</h2>
+            <h2 id="dirTitle" data-i18n="dir.title">AI Indie Games</h2>
           </div>
           <p class="scope-note" id="dirNote" data-i18n="dir.note">Curated hub for AI-made indie games — verified Dec 24, 2026. Every game here is AI-native or AI-disclosed; the other shelves are for building your own.</p>
         </div>
@@ -352,14 +352,29 @@
       </div>
     </section>
 
-    <!-- ───────────── SLIM RIBBON (right under the AI games grid) ───────────── -->
+    <!-- ───────────── NATIVE SLIM BANNER STRIP (right under the AI games grid) ───────────── -->
     <section class="ribbon-wrap" aria-label="From our studio">
       <div class="container">
-        <a class="ribbon" href="#studio">
-          <span class="ribbon-tag" data-i18n="ribbon.tag">From our studio</span>
-          <span class="ribbon-text"><b data-i18n="ribbon.lead">Inspired to make your own AI game?</b> <span data-i18n="ribbon.text">Explore our studio's tools, audio &amp; starter packs</span></span>
-          <span class="ribbon-link"><span data-i18n="ribbon.link">Explore</span> <span aria-hidden="true">→</span></span>
-        </a>
+        <div class="slim-strip">
+          <a class="slim-banner" href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener noreferrer">
+            <span class="slim-thumb"><img src="assets/promo-mcplix.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="slim-copy">
+              <span class="slim-kicker">MCPlix</span>
+              <span class="slim-title" data-i18n="slim.mcplixTitle">Deterministic MCP tools for AI agents</span>
+              <span class="slim-text" data-i18n="slim.mcplixText">Compact JSON receipts, 3 free calls a day — 11 live utilities.</span>
+            </span>
+            <span class="slim-cta"><span data-i18n="slim.mcplixCta">Explore MCP Tools</span> <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="slim-banner" href="https://imloveleejoy-code.github.io/flopdesk/" target="_blank" rel="noopener noreferrer">
+            <span class="slim-thumb"><img src="assets/promo-flopdesk.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"></span>
+            <span class="slim-copy">
+              <span class="slim-kicker">FlopDesk</span>
+              <span class="slim-title" data-i18n="slim.flopdeskTitle">Retro toolkits &amp; starter packs for creators</span>
+              <span class="slim-text" data-i18n="slim.flopdeskText">10 tiny MCP tools, no card needed.</span>
+            </span>
+            <span class="slim-cta"><span data-i18n="slim.flopdeskCta">Preview Packs · Coming soon</span> <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -407,15 +422,19 @@
       </div>
     </section>
 
-    <!-- ───────────── BUILT BY OUR STUDIO ───────────── -->
+    <!-- ───────────── FEATURED ECOSYSTEM (tools & packs) ───────────── -->
     <section class="section studio-section" id="studio" aria-labelledby="studioTitle">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="studio.eyebrow">Built by our studio</p>
-          <h2 id="studioTitle" data-i18n="studio.title">More from the same makers</h2>
-          <p class="section-sub" data-i18n="studio.sub">Independent tools and starter packs we design and run ourselves — for people making their own games.</p>
+        <div class="section-head studio-head">
+          <div>
+            <p class="eyebrow" data-i18n="studio.eyebrow">Featured ecosystem</p>
+            <h2 id="studioTitle" data-i18n="studio.title">Featured Tools &amp; Packs</h2>
+            <p class="section-sub" data-i18n="studio.sub">Selected tools, utilities, and starter packs for indie game creators.</p>
+          </div>
+          <a class="sponsor-link" href="mailto:imloveleejoy@gmail.com?subject=PlayForge%20featured%20slot%20inquiry" data-i18n="studio.sponsor">Sponsor a slot →</a>
         </div>
         <div class="studio-grid" id="studioGrid"></div>
+        <p class="studio-note" data-i18n="studio.note">Includes house products operated by PlayForge.</p>
       </div>
     </section>
   </main>
@@ -539,6 +558,10 @@
       </button>
     </div>
     <div class="drawer-body">
+      <div class="drawer-thumb" id="drawerThumb" hidden>
+        <img id="drawerThumbImg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="drawer-credit" id="drawerThumbCredit" data-i18n="drawer.imageCredit">Image from official store page</span>
+      </div>
       <h2 id="drawerTitle"></h2>
       <p class="drawer-summary" id="drawerSummary"></p>
 
